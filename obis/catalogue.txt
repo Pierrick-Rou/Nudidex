@@ -1,0 +1,964 @@
+o1783803|Abronica payaso||Abronicidae||a|||||gen|indo:R:2 phil:U:23|
+o1036951|Abronica purpureoanulata||Abronicidae||a|||||gen|indo:U:7 phil:U:9|
+o1783804|Abronica turon||Abronicidae||a|||||gen|indo:R:3|
+acanthodoris|Acanthodoris pilosa|Acanthodoris poilue|Onchidorididae|3|d|#e8e2da||#b8aea3||spots|atl:C:44|Aspect « poilu » dû à de fines papilles, gris à jaunâtre.
+o527814|Actinocyclus verrucosus||Actinocyclidae||d|||||gen|indo:VR:1 phil:VR:1|
+o531079|Aegires citrinus||Aegiridae||d|||||gen|phil:E:1|
+o388696|Aegires exeches||Aegiridae||d|||||gen|indo:U:12 phil:R:3|
+o388697|Aegires flores||Aegiridae||d|||||gen|indo:R:2 phil:U:8 thai:R:2|
+o388694|Aegires hapsis||Aegiridae||d|||||gen|indo:R:2|
+o388698|Aegires incusus||Aegiridae||d|||||gen|phil:R:2|
+o388699|Aegires lemoncello||Aegiridae||d|||||gen|phil:R:2|
+o138704|Aegires leuckartii||Aegiridae||d|||||gen|med:U:26|
+o388700|Aegires malinus||Aegiridae||d|||||gen|indo:VR:1 phil:U:7|
+o138705|Aegires palensis||Aegiridae||d|||||gen|med:U:11|
+o388702|Aegires petalis||Aegiridae||d|||||gen|phil:E:1|
+o138706|Aegires punctilucens||Aegiridae||d|||||gen|med:R:3 atl:U:14|
+o531083|Aegires villosus||Aegiridae||d|||||gen|red:U:5 indo:C:173 phil:C:163 mal:U:7 thai:R:2|
+o880371|Aeolidia filomenae||Aeolidiidae||a|||||gen|atl:C:57|
+aeolidia|Aeolidia papillosa|Éolidie papilleuse|Aeolidiidae|10|a|#c9a98a||#f2ece2|#b08b6b|none|atl:C:27|Grande éolide brun-gris couverte de cérates aplatis, prédatrice d'anémones.
+o138710|Aeolidiella alderi||Aeolidiidae||a|||||gen|med:C:188 atl:C:54|
+o138711|Aeolidiella glauca||Aeolidiidae||a|||||gen|atl:R:6|
+o138714|Aeolidiella sanguinea||Aeolidiidae||a|||||gen|med:R:2 atl:C:31|
+o599575|Aeolidiopsis ransoni||Aeolidiidae||a|||||gen|red:VR:1 indo:R:4 phil:R:2 mal:VR:1 thai:R:2|
+o457222|Aldisa albatrossae||Cadlinidae||d|||||gen|indo:VR:1 phil:VR:1|
+o138735|Aldisa banyulensis||Cadlinidae||d|||||gen|med:R:3|
+o458122|Aldisa erwinkoehleri||Cadlinidae||d|||||gen|indo:R:4 thai:C:43|
+o1023224|Aldisa fragaria||Cadlinidae||d|||||gen|phil:E:1|
+o585313|Aldisa smaragdina||Cadlinidae||d|||||gen|atl:E:1|
+o457223|Aldisa williamsi||Cadlinidae||d|||||gen|indo:U:7|
+o138739|Aldisa zetlandica||Cadlinidae||d|||||gen|atl:E:1|
+o1424909|Amphorina farrani||Eubranchidae||a|||||gen|med:C:53 atl:C:22|
+o1424910|Amphorina linensis||Eubranchidae||a|||||gen|med:U:8 atl:R:3|
+o423079|Amphorina pallida||Eubranchidae||a|||||gen|atl:E:1|
+o1424908|Amphorina viriola||Eubranchidae||a|||||gen|med:C:105 atl:U:7|
+o140029|Ancula gibbosa||Goniodorididae||d|||||gen|atl:U:9|
+o138762|Anisodoris marmorata||Discodorididae||d|||||gen|atl:R:2|
+o730414|Anteaeolidiella cacaotica||Aeolidiidae||a|||||gen|indo:R:5 phil:R:5 thai:VR:1|
+o404966|Anteaeolidiella indica||Aeolidiidae||a|||||gen|indo:E:1|
+o730437|Anteaeolidiella lurana||Aeolidiidae||a|||||gen|med:R:3|
+o730435|Anteaeolidiella takanosimensis||Aeolidiidae||a|||||gen|indo:E:1|
+antiopella|Antiopella cristata|Janolus à crête|Proctonotidae|7|a|#f3eedb||#2bb3ff|#e6e0c4|none|med:C:249 atl:C:33|Cérates transparents à reflets bleus, crête entre les rhinophores.
+o599284|Antonietta janthina||Facelinidae||a|||||gen|indo:U:17 phil:U:9 thai:U:4|
+o532402|Aporodoris millegrana||Discodorididae||d|||||gen|med:R:2 atl:VR:1|
+o138763|Archidoris pseudoargus||Dorididae||d|||||gen|med:C:39 atl:C:240 phil:VR:1|
+o1732006|Archidoris vayssierea||Dorididae||d|||||gen|med:E:1|
+o597314|Ardeadoris angustolutea||Chromodorididae||d|||||gen|indo:U:19 phil:C:39 mal:VR:1 thai:U:7|
+o597315|Ardeadoris averni||Chromodorididae||d|||||gen|indo:C:27 phil:C:30 mal:R:3 thai:C:8|
+o597320|Ardeadoris carlsoni||Chromodorididae||d|||||gen|mal:VR:1 thai:VR:1|
+o597321|Ardeadoris cruenta||Chromodorididae||d|||||gen|indo:C:35 phil:U:11 mal:VR:1|
+ardea_egr|Ardeadoris egretta|Ardeadoris aigrette|Chromodorididae|8|d|#ffffff|#ffd400|#ffffff||none|med:R:2 indo:C:41 phil:C:179 mal:C:27|Grande doris blanche immaculée bordée de jaune.
+o597322|Ardeadoris electra||Chromodorididae||d|||||gen|red:VR:1 indo:R:2 phil:VR:1 mal:VR:1 thai:VR:1|
+o597323|Ardeadoris poliahu||Chromodorididae||d|||||gen|indo:VR:1 thai:VR:1|
+o597316|Ardeadoris pullata||Chromodorididae||d|||||gen|phil:R:4|
+o597317|Ardeadoris rubroannulata||Chromodorididae||d|||||gen|indo:E:1|
+o597324|Ardeadoris symmetrica||Chromodorididae||d|||||gen|indo:R:2 phil:R:2 mal:VR:1|
+o558911|Armina babai||Arminidae||d|||||gen|phil:E:1|
+o558915|Armina comta||Arminidae||d|||||gen|indo:R:2 phil:R:5|
+o138804|Armina loveni||Arminidae||d|||||gen|med:E:1|
+armina|Armina maculata|Armina tachetée|Arminidae|7|d|#e8833a||#ffffff||stripes|med:U:13 atl:VR:1|Orange à bande et taches blanches, sur les plumes de mer (pennatules).
+o558919|Armina magna||Arminidae||d|||||gen|indo:R:3 phil:R:5|
+o597075|Armina major||Arminidae||d|||||gen|phil:R:2|
+o138806|Armina neapolitana||Arminidae||d|||||gen|med:E:1|
+o990404|Armina occulta||Arminidae||d|||||gen|indo:U:11 phil:C:41 thai:VR:1|
+o558920|Armina papillata||Arminidae||d|||||gen|phil:VR:1 thai:VR:1|
+o558921|Armina paucifoliata||Arminidae||d|||||gen|phil:R:2|
+o1764950|Armina rubida||Arminidae||d|||||gen|red:VR:1 indo:U:9 phil:U:8|
+o990403|Armina scotti||Arminidae||d|||||gen|indo:C:43 phil:C:45 thai:C:14|
+o558923|Armina semperi||Arminidae||d|||||gen|indo:C:30 phil:C:24 mal:U:9 thai:C:8|
+o138807|Armina tigrina||Arminidae||d|||||gen|med:C:71|
+o558924|Armina variolosa||Arminidae||d|||||gen|phil:E:1|
+o215302|Asteronotus cespitosus||Discodorididae||d|||||gen|indo:C:55 phil:C:39 mal:R:2 thai:C:12|
+o872645|Asteronotus hepaticus||Discodorididae||d|||||gen|med:VR:1 indo:U:22 phil:U:14|
+o1470132|Asteronotus markaensis||Discodorididae||d|||||gen|red:R:2|
+o387699|Asteronotus mimeticus||Discodorididae||d|||||gen|indo:U:7 phil:C:53|
+o1470133|Asteronotus namuro||Discodorididae||d|||||gen|red:E:1|
+o387700|Asteronotus spongicolus||Discodorididae||d|||||gen|red:R:2 indo:R:2 phil:U:10|
+o872604|Atagema echinata||Discodorididae||d|||||gen|indo:E:1|
+o138764|Atagema gibba||Discodorididae||d|||||gen|atl:U:8|
+o599494|Atagema intecta||Discodorididae||d|||||gen|red:U:4 indo:C:50 phil:C:24 mal:R:2 thai:VR:1|
+o719015|Atagema ornata||Discodorididae||d|||||gen|indo:C:29 phil:U:10 thai:U:4|
+o1646313|Atagema papillosa||Discodorididae||d|||||gen|indo:R:2|
+o598767|Atagema spongiosa||Discodorididae||d|||||gen|indo:U:16 phil:U:7 mal:U:7 thai:R:3|
+o1565669|Atalodoris inconspicua||Onchidorididae||d|||||gen|atl:R:2|
+o1565334|Atalodoris pictoni||Onchidorididae||d|||||gen|med:VR:1 atl:VR:1|
+o1565333|Atalodoris pusilla||Onchidorididae||d|||||gen|atl:R:2|
+o1736104|Avaldesia albomacula||Discodorididae||d|||||gen|phil:R:5 thai:R:2|
+o1736102|Avaldesia tahala||Discodorididae||d|||||gen|indo:R:5 phil:R:4|
+o1736103|Avaldesia tamatoa||Discodorididae||d|||||gen|phil:R:2|
+o181256|Babakina anadoni||Babakinidae||a|||||gen|atl:U:13|
+o457532|Babakina indopacifica||Babakinidae||a|||||gen|indo:R:6 phil:U:10|
+o1047764|Baenopsis baetica||Flabellinopsidae||a|||||gen|med:VR:1 atl:R:6|
+o534041|Baeolidia australis||Aeolidiidae||a|||||gen|phil:E:1|
+o763965|Baeolidia gracilis||Aeolidiidae||a|||||gen|phil:E:1|
+o599576|Baeolidia japonica||Aeolidiidae||a|||||gen|indo:R:4 phil:R:4|
+o730674|Baeolidia major||Aeolidiidae||a|||||gen|red:VR:1 indo:U:13 phil:U:11 mal:VR:1 thai:VR:1|
+o730416|Baeolidia moebii||Aeolidiidae||a|||||gen|med:VR:1 red:U:5 indo:C:29 phil:C:39 thai:VR:1|
+o730412|Baeolidia salaamica||Aeolidiidae||a|||||gen|atl:R:6 red:VR:1 indo:U:12 phil:R:4 thai:C:13|
+o763963|Baeolidia variabilis||Aeolidiidae||a|||||gen|indo:VR:1 phil:R:6|
+o140788|Baptodoris cinnabarina||Discodorididae||d|||||gen|med:U:8|
+berghia|Berghia coerulescens|Berghie bleutée|Aeolidiidae|6|a|#f2e5d0||#ffd400|#7aa0d6|none|med:C:92 atl:U:14|Cérates bleutés à pointes jaunes, rhinophores papilleux.
+o138717|Berghia columbina||Aeolidiidae||a|||||gen|atl:E:1|
+o196604|Berghia verrucicornis||Aeolidiidae||a|||||gen|med:C:52 atl:U:7|
+o1723419|Bermudella brunneomaculata||Goniodorididae||d|||||gen|indo:C:103 phil:C:81|
+o1723375|Bermudella harastii||Goniodorididae||d|||||gen|indo:U:14|
+o1723423|Bermudella japonica||Goniodorididae||d|||||gen|phil:R:4|
+o1723422|Bermudella pellucida||Goniodorididae||d|||||gen|med:VR:1 indo:VR:1 mal:VR:1|
+o140030|Bermudella polycerelloides||Goniodorididae||d|||||gen|med:C:38|
+o1723429|Bermudella purpureolineata||Goniodorididae||d|||||gen|indo:R:2 phil:R:5|
+bornella_ang|Bornella anguilla|Bornelle anguille|Bornellidae|6|a|#d8a070||#ffffff|#e08a50|none|indo:C:58 phil:C:45 mal:U:8 thai:C:12|Nage comme une anguille, cérates en doigts.
+o532448|Bornella calcarata||Bornellidae||a|||||gen|indo:E:1|
+o458158|Bornella dotoides||Bornellidae||a|||||gen|indo:R:3 phil:VR:1|
+o549606|Bornella hermanni||Bornellidae||a|||||gen|indo:U:8 phil:R:2 mal:U:4 thai:U:4|
+bornella_st|Bornella stellifer|Bornelle étoilée|Bornellidae|3|a|#ffffff||#ffd400|#ff8a1a|none|indo:R phil:R mal:R thai:R|Blanche à réseau orange, rhinophores en étoile.
+o404964|Bornella stellifera||Bornellidae||a|||||gen|med:VR:1 red:VR:1 indo:U:22 phil:VR:1 mal:C:21 thai:C:23|
+o730446|Bulbaeolidia alba||Aeolidiidae||a|||||gen|red:R:2 indo:C:29 phil:C:43 mal:U:5 thai:U:5|
+o1457500|Cabangus noahi||Dendronotidae||a|||||gen|indo:R:2 phil:VR:1|
+o1457499|Cabangus regius||Dendronotidae||a|||||gen|indo:C:89 phil:C:54 mal:C:13|
+cadlina|Cadlina laevis|Cadline lisse|Cadlinidae|3|d|#f8f8f6|#ffe14d|#ffe14d||spots|atl:C:51|Blanche translucide, petites taches et bordure jaunes.
+o139135|Cadlina pellucida||Cadlinidae||d|||||gen|med:R:2 atl:C:44|
+o559712|Cadlinella hirsuta||Cadlinellidae||d|||||gen|phil:R:2|
+o558431|Cadlinella ornatissima||Cadlinellidae||d|||||gen|red:C:6 indo:C:53 phil:C:128 mal:C:17 thai:C:19|
+o559711|Cadlinella subornatissima||Cadlinellidae||d|||||gen|indo:R:3|
+o138960|Calma glaucoides||Calmidae||a|||||gen|med:R:4 atl:U:16|
+o181241|Calma gobioophaga||Calmidae||a|||||gen|med:R:5 atl:U:13|
+calmella|Calmella cavolini|Calmelle de Cavolini|Flabellinidae|2.5|a|#ffd8c2||#ffffff|#ff8c4a|none|med:C:295|Petite éolide translucide à cérates orange.
+o1048800|Calmella gaditana||Flabellinidae||a|||||gen|med:VR:1 atl:VR:1|
+caloria|Caloria elegans|Calorie élégante|Facelinidae|3|a|#ff9c33||#3a5bd9|#ff7a1a|none|med:C:176 atl:R:5|Orange vif, cérates orange à anneau bleu sous la pointe.
+o181240|Caloria indica||Facelinidae||a|||||gen|med:R:2 red:C:9 indo:C:476 phil:C:264 mal:C:37 thai:C:114|
+o872548|Caloria militaris||Facelinidae||a|||||gen|med:U:11 indo:R:5 phil:R:5 mal:C:14 thai:C:27|
+o1511661|Caloria quatrefagesi||Facelinidae||a|||||gen|med:C:113|
+o1669251|Candiella lineata||Tritoniidae||d|||||gen|med:VR:1 atl:C:23|
+o1669252|Candiella manicata||Tritoniidae||d|||||gen|med:C:58 atl:U:8|
+o1669253|Candiella odhneri||Tritoniidae||d|||||gen|med:C:127 atl:C:102|
+o1321828|Candiella plebeia||Tritoniidae||d|||||gen|atl:U:7|
+o1669257|Candiella striata||Tritoniidae||d|||||gen|med:C:174|
+o729926|Capellinia doriae||Eubranchidae||a|||||gen|med:U:18|
+o1829468|Capellinia vittata||Eubranchidae||a|||||gen|atl:U:11|
+o1723344|Cargoa problematica||Goniodorididae||d|||||gen|med:R:3|
+o758443|Carminodoris armata||Discodorididae||d|||||gen|indo:R:2 thai:VR:1|
+o872609|Carminodoris bifurcata||Discodorididae||d|||||gen|indo:C:35 phil:U:10|
+o872610|Carminodoris estrelyado||Discodorididae||d|||||gen|red:VR:1 indo:C:168 phil:C:31 mal:U:6 thai:VR:1|
+o872611|Carminodoris flammea||Discodorididae||d|||||gen|indo:C:26 phil:U:17 thai:VR:1|
+o872612|Carminodoris grandiflora||Discodorididae||d|||||gen|red:R:2 indo:U:23 phil:U:11 thai:R:2|
+o1304880|Carminodoris nodulosa||Discodorididae||d|||||gen|indo:U:7 phil:R:3 thai:VR:1|
+o1048787|Carronella pellucida||Flabellinidae||a|||||gen|med:E:1|
+o140776|Cephalopyge trematoides||Phylliroidae||a|||||gen|phil:R:2|
+o1723355|Ceratodoris kendi||Goniodorididae||d|||||gen|indo:U:11 phil:C:25|
+o1723462|Ceratodoris kondoi||Goniodorididae||d|||||gen|indo:R:3 phil:U:15|
+o1723463|Ceratodoris lambat||Goniodorididae||d|||||gen|phil:E:1|
+o1723464|Ceratodoris nakamotoensis||Goniodorididae||d|||||gen|indo:VR:1 phil:U:23 mal:U:4|
+o1723345|Ceratodoris plana||Goniodorididae||d|||||gen|indo:R:2 phil:VR:1|
+o1723474|Ceratodoris virginiae||Goniodorididae||d|||||gen|indo:E:1|
+o536730|Ceratophyllidia africana||Phyllidiidae||d|||||gen|indo:U:8 phil:VR:1 thai:R:2|
+o560055|Ceratosoma bicolor||Chromodorididae||d|||||gen|phil:R:2|
+o558618|Ceratosoma gracillimum||Chromodorididae||d|||||gen|red:R:3 indo:C:329 phil:C:150 mal:C:12 thai:U:4|
+cerat_tenue|Ceratosoma tenue|Ceratosoma élancé|Chromodorididae|10|d|#ff6a1a||#4a2aa0||spots|red:C:6 indo:C:356 phil:C:69 mal:R:3 thai:VR:1|Orange à points violets, silhouette anguleuse.
+cerat_tril|Ceratosoma trilobatum|Ceratosoma trilobé|Chromodorididae|10|d|#ff8a2a||#9a3ac0||spots|indo:C:274 phil:C:70 mal:C:10 thai:C:21|Orange à taches violettes, corne dorsale au-dessus des branchies.
+o558180|Cerberilla affinis||Aeolidiidae||a|||||gen|indo:U:14 phil:U:17|
+o599577|Cerberilla africana||Aeolidiidae||a|||||gen|phil:E:1|
+o599579|Cerberilla albopunctata||Aeolidiidae||a|||||gen|indo:R:4 phil:R:3|
+o558181|Cerberilla ambonensis||Aeolidiidae||a|||||gen|indo:R:4 thai:R:2|
+o599580|Cerberilla annulata||Aeolidiidae||a|||||gen|red:VR:1 indo:R:4 phil:R:5|
+o138719|Cerberilla bernadettae||Aeolidiidae||a|||||gen|med:U:19|
+o534051|Cerberilla incola||Aeolidiidae||a|||||gen|indo:R:2|
+o423274|Chlamylla borealis||Paracoryphellidae||a|||||gen|atl:E:1|
+o209584|Chromodoris africana||Chromodorididae||d|||||gen|red:C:20 phil:R:2|
+o1533655|Chromodoris alcalai||Chromodorididae||d|||||gen|indo:C:220 phil:C:113 mal:C:84|
+chromo_annae|Chromodoris annae|Chromodoris d'Anne|Chromodorididae|5|d|#2f7bff|#ffd04a|#111111||lines|indo:C:906 phil:C:1153 mal:C:138 thai:U:4|Bleue à lignes noires, bordure blanche puis jaune-orangé.
+chromo_ann|Chromodoris annulata|Chromodoris annelée|Chromodorididae|5|d|#ffffff|#ff8a00|#9b59d0||rings|red:U|Blanche à anneaux violet-brun et bord orange.
+o558319|Chromodoris aspersa||Chromodorididae||d|||||gen|med:VR:1 red:R:2 indo:U:8 phil:U:10 thai:U:5|
+o1450723|Chromodoris balat||Chromodorididae||d|||||gen|indo:U:11 phil:U:7|
+o1450725|Chromodoris baqe||Chromodorididae||d|||||gen|red:C:10|
+o558228|Chromodoris burni||Chromodorididae||d|||||gen|indo:R:4 phil:R:4|
+chromo_cole|Chromodoris colemani|Chromodoris de Coleman|Chromodorididae|3|d|#ffffff|#ff8a1a|#2a3ac0||lines|indo:C:49 phil:C:163 mal:C:17 thai:U:4|Blanche à lignes bleu foncé, bord orange.
+chromo_dianae|Chromodoris dianae|Chromodoris de Diane|Chromodorididae|4|d|#2f7bff|#ff8a1a|#111111||lines|indo:C:178 phil:C:157 mal:C:57 thai:VR:1|Proche d'annae, branchies et rhinophores orange.
+chromo_elis|Chromodoris elisabethina|Chromodoris d'Élisabeth|Chromodorididae|5|d|#1b5cff|#ff9a1a|#111111||lines|indo:C:32 phil:U:17 mal:U:4 thai:U:4|Bleu profond, lignes noires, bord orange.
+o209587|Chromodoris hamiltoni||Chromodorididae||d|||||gen|indo:E:1|
+o606221|Chromodoris inopinata||Chromodorididae||d|||||gen|indo:R:4 phil:VR:1|
+o457496|Chromodoris joshi||Chromodorididae||d|||||gen|indo:U:12 phil:C:100|
+o1450726|Chromodoris kalawakan||Chromodorididae||d|||||gen|indo:R:6 phil:C:40|
+o558218|Chromodoris lineolata||Chromodorididae||d|||||gen|med:VR:1 indo:R:2 phil:R:6|
+chromo_lochi|Chromodoris lochi|Chromodoris de Loch|Chromodorididae|4|d|#5fa8ff|#ffffff|#111111||lines|indo:C:546 phil:C:409 mal:U:8 thai:U|Bleue à trois lignes noires, branchies translucides.
+chromo_magn|Chromodoris magnifica|Chromodoris magnifique|Chromodorididae|5|d|#ff8a1a|#ffffff|#111111||stripes|red:R:3 indo:C:488 phil:C:439 mal:C:102 thai:C:25|Bande centrale orange, bandes noires et blanches.
+o458495|Chromodoris mandapamensis||Chromodorididae||d|||||gen|indo:VR:1 phil:VR:1 mal:VR:1 thai:C:31|
+o457497|Chromodoris michaeli||Chromodorididae||d|||||gen|indo:U:21 phil:C:39 mal:U:4|
+chromo_quad|Chromodoris quadricolor|Doris pyjama|Chromodorididae|6|d|#2b6cf0|#ff8a1a|#111111||stripes|red:C:317 indo:R:3 phil:VR:1|Bleue à bandes noires et blanches, bord orange : l'emblème de la mer Rouge.
+o1450727|Chromodoris quagga||Chromodorididae||d|||||gen|indo:U:17 phil:R:4|
+o558225|Chromodoris striatella||Chromodorididae||d|||||gen|indo:R:3 phil:R:4|
+chromo_strig|Chromodoris strigata|Chromodoris striée|Chromodorididae|3|d|#ffd400|#ffffff|#111111||lines|red:VR:1 indo:C:203 phil:C:184 mal:C:32 thai:R|Jaune à lignes noires, bord blanc.
+chromo_willani|Chromodoris willani|Chromodoris de Willan|Chromodorididae|4|d|#bfe2ff|#ffffff|#111111||lines|med:VR:1 indo:C:335 phil:C:710 mal:C:162|Bleu très pâle à lignes noires, bord blanc.
+o139408|Corambe testudinaria||Corambidae||d|||||gen|med:VR:1 atl:R:2|
+o139980|Coryphella browni||Coryphellidae||a|||||gen|atl:R:3|
+o1572548|Coryphella chriskaugei||Coryphellidae||a|||||gen|atl:R:4|
+o139981|Coryphella gracilis||Coryphellidae||a|||||gen|atl:R:2|
+o139982|Coryphella lineata||Coryphellidae||a|||||gen|med:U:19 atl:U:11|
+o139983|Coryphella nobilis||Coryphellidae||a|||||gen|phil:E:1|
+o139987|Coryphella verrucosa||Coryphellidae||a|||||gen|atl:E:1|
+o1578297|Coryphellina aurora||Flabellinidae||a|||||gen|indo:U:7 thai:C:33|
+o1047491|Coryphellina delicata||Flabellinidae||a|||||gen|indo:U:21 phil:U:21|
+cory_exopt|Coryphellina exoptata|Flabelline désirée|Flabellinidae|3|a|#d9a0f0||#ffffff|#ff6a1a|none|med:R:5 indo:C:484 phil:C:198 mal:C:100 thai:C:33|Mauve, cérates orange à pointes blanches.
+o1578296|Coryphellina flamma||Flabellinidae||a|||||gen|indo:C:155 phil:C:97 mal:C:26 thai:C:13|
+o1047496|Coryphellina lotos||Flabellinidae||a|||||gen|indo:U:7 phil:C:32 mal:R:2 thai:R:2|
+o1047497|Coryphellina marcusorum||Flabellinidae||a|||||gen|phil:E:1|
+o1578295|Coryphellina pannae||Flabellinidae||a|||||gen|phil:E:1|
+o1578294|Coryphellina pseudolotos||Flabellinidae||a|||||gen|indo:VR:1 phil:U:10 mal:VR:1 thai:VR:1|
+coryph_rubro|Coryphellina rubrolineata|Flabelline à lignes rouges|Flabellinidae|3|a|#ffb3d1||#ffffff|#d24a9a|none|med:U:23 red:C:6 indo:C:175 phil:C:90 mal:C:42 thai:C:28|Rose à lignes rouge-violet, cérates violets à pointes blanches.
+o606239|Cratena affinis||Facelinidae||a|||||gen|phil:R:2|
+o534062|Cratena lineata||Facelinidae||a|||||gen|med:VR:1 indo:U:20 phil:U:10 mal:R:2 thai:C:8|
+cratena|Cratena peregrina|Cratène voyageuse|Facelinidae|4|a|#f4f1ee||#5fb8ff|#9a2f1f|none|med:C:1862 atl:U:16|Corps blanc, cérates rouge-brun à pointes bleu irisé, deux taches orange sur la tête.
+o599286|Cratena simba||Facelinidae||a|||||gen|red:VR:1 indo:C:137 phil:C:51|
+o531201|Crimora lutea||Polyceridae||d|||||gen|indo:R:2|
+crimora|Crimora papillata|Crimora papillée|Polyceridae|2.5|d|#fff3d6||#ff8a00|#ff8a00|spots|med:C:38 atl:C:76|Jaune pâle couverte de papilles orange ramifiées.
+o534009|Crosslandia viridis||Scyllaeidae||a|||||gen|red:VR:1 indo:VR:1|
+o141627|Cuthona nana||Cuthonidae||a|||||gen|atl:E:1|
+o141630|Cuthona perca||Cuthonidae||a|||||gen|med:E:1|
+o893251|Cuthonella concinna||Cuthonellidae||a|||||gen|atl:E:1|
+o533874|Dendrodoris albobrunnea||Dendrodorididae||d|||||gen|indo:VR:1 phil:R:3|
+o533872|Dendrodoris albopurpura||Dendrodorididae||d|||||gen|red:VR:1 phil:VR:1|
+o533877|Dendrodoris arborescens||Dendrodorididae||d|||||gen|indo:R:2 phil:R:5|
+o537024|Dendrodoris atromaculata||Dendrodorididae||d|||||gen|phil:R:4|
+o537025|Dendrodoris carbunculosa||Dendrodorididae||d|||||gen|indo:C:26 phil:U:9 mal:VR:1 thai:R:2|
+o537018|Dendrodoris coronata||Dendrodorididae||d|||||gen|red:VR:1 phil:U:9|
+o537039|Dendrodoris elizabethina||Dendrodorididae||d|||||gen|thai:R:2|
+o533873|Dendrodoris elongata||Dendrodorididae||d|||||gen|phil:U:16 mal:VR:1 thai:R:2|
+o181233|Dendrodoris fumata||Dendrodorididae||d|||||gen|red:U:4 indo:U:15 phil:U:11 mal:R:2 thai:R:3|
+o139516|Dendrodoris grandiflora||Dendrodorididae||d|||||gen|med:C:95 atl:U:13|
+o537032|Dendrodoris guttata||Dendrodorididae||d|||||gen|indo:C:73 phil:U:21|
+o139517|Dendrodoris herytra||Dendrodorididae||d|||||gen|med:R:2 atl:R:4|
+o550448|Dendrodoris krusensternii||Dendrodorididae||d|||||gen|indo:C:104 phil:C:30 mal:C:14 thai:C:28|
+o139518|Dendrodoris limbata||Dendrodorididae||d|||||gen|med:C:342 atl:C:17|
+o139519|Dendrodoris nigra||Dendrodorididae||d|||||gen|med:VR:1 red:VR:1 indo:C:33 phil:C:53 mal:U:5 thai:C:14|
+o1355357|Dendrodoris nigropunctata||Dendrodorididae||d|||||gen|med:E:1|
+o537040|Dendrodoris rainfordi||Dendrodorididae||d|||||gen|mal:R:2 thai:VR:1|
+o748382|Dendrodoris temarana||Dendrodorididae||d|||||gen|med:C:52 atl:U:8|
+o537016|Dendrodoris tuberculosa||Dendrodorididae||d|||||gen|red:U:4 indo:C:32 phil:C:37 mal:U:4 thai:U:5|
+o548242|Dendronotus albus||Dendronotidae||a|||||gen|indo:E:1|
+dendronotus|Dendronotus frondosus|Dendronote feuillu|Dendronotidae|5|a|#c79a62||#ffffff|#a27a4a|none|atl:C:17|Appendices dorsaux ramifiés comme des arbres, couleur variable.
+o1651389|Dendronotus keatleyae||Dendronotidae||a|||||gen|atl:E:1|
+o558941|Dermatobranchus albus||Arminidae||d|||||gen|red:R:2 indo:U:19 phil:C:37 mal:U:4 thai:U:5|
+o558975|Dermatobranchus caeruleomaculatus||Arminidae||d|||||gen|indo:U:20 phil:C:47 mal:U:8 thai:U:5|
+o558977|Dermatobranchus cymatilis||Arminidae||d|||||gen|phil:R:5|
+o558978|Dermatobranchus dendronephthyphagus||Arminidae||d|||||gen|indo:VR:1 phil:R:2 mal:R:3 thai:U:5|
+o558984|Dermatobranchus fasciatus||Arminidae||d|||||gen|indo:U:9 phil:U:13 thai:VR:1|
+o558942|Dermatobranchus fortunatus||Arminidae||d|||||gen|indo:U:20 phil:U:22 mal:C:11 thai:C:17|
+o558985|Dermatobranchus funiculus||Arminidae||d|||||gen|indo:U:22 phil:C:57 mal:U:6|
+o558944|Dermatobranchus gonatophorus||Arminidae||d|||||gen|red:VR:1 indo:R:2 phil:U:8 thai:C:11|
+o558986|Dermatobranchus kalyptos||Arminidae||d|||||gen|indo:U:12 phil:R:5|
+o558987|Dermatobranchus kokonas||Arminidae||d|||||gen|phil:VR:1 mal:R:2 thai:VR:1|
+o558988|Dermatobranchus leoni||Arminidae||d|||||gen|indo:VR:1 phil:VR:1|
+o558990|Dermatobranchus oculus||Arminidae||d|||||gen|indo:R:2|
+o558945|Dermatobranchus ornatus||Arminidae||d|||||gen|red:R:2 indo:U:23 phil:U:11 mal:U:5 thai:C:20|
+o558946|Dermatobranchus otome||Arminidae||d|||||gen|indo:VR:1 mal:VR:1 thai:VR:1|
+o558991|Dermatobranchus phyllodes||Arminidae||d|||||gen|indo:R:2 phil:U:21|
+o558952|Dermatobranchus primus||Arminidae||d|||||gen|indo:U:14 mal:R:2 thai:VR:1|
+o558947|Dermatobranchus pustulosus||Arminidae||d|||||gen|indo:U:17 phil:C:33 mal:VR:1|
+o558993|Dermatobranchus rodmani||Arminidae||d|||||gen|indo:U:8 phil:U:7 mal:R:2 thai:R:2|
+o558994|Dermatobranchus semilunus||Arminidae||d|||||gen|indo:U:9 phil:C:27 mal:U:5 thai:U:4|
+o558953|Dermatobranchus semistriatus||Arminidae||d|||||gen|indo:R:3 phil:VR:1 mal:VR:1 thai:VR:1|
+o558937|Dermatobranchus striatus||Arminidae||d|||||gen|indo:U:8 phil:R:4 thai:VR:1|
+o558995|Dermatobranchus tuberculatus||Arminidae||d|||||gen|red:R:2 indo:U:7 phil:C:26 mal:R:2 thai:R:2|
+o889591|Diaphorodoris alba||Calycidorididae||d|||||gen|med:C:222 atl:C:94|
+o140630|Diaphorodoris luteocincta||Calycidorididae||d|||||gen|med:U:25 atl:C:32|
+o597117|Diaphorodoris mitsuii||Calycidorididae||d|||||gen|indo:R:2 phil:VR:1|
+o140631|Diaphorodoris papillata||Calycidorididae||d|||||gen|med:C:375 atl:C:31|
+o458455|Diaulula cerebralis||Discodorididae||d|||||gen|phil:R:2|
+o536817|Diaulula sandiegensis||Discodorididae||d|||||gen|atl:E:1|
+o139937|Dicata odhneri||Facelinidae||a|||||gen|med:C:44 atl:R:2|
+o578705|Discodoris boholiensis||Discodorididae||d|||||gen|indo:C:271 phil:C:134 mal:C:25 thai:C:22|
+o578707|Discodoris cebuensis||Discodorididae||d|||||gen|red:U:4 indo:C:32 phil:C:26|
+o139575|Discodoris stellifera||Discodorididae||d|||||gen|med:C:36 atl:R:3|
+o220380|Diversidoris aurantionodulosa||Chromodorididae||d|||||gen|indo:VR:1 phil:VR:1 thai:R:2|
+o597311|Diversidoris crocea||Chromodorididae||d|||||gen|indo:U:21 phil:C:143 mal:U:7 thai:VR:1|
+o597312|Diversidoris flava||Chromodorididae||d|||||gen|red:VR:1 indo:U:22 phil:U:18 thai:C:8|
+dondice|Dondice banyulensis|Dondice de Banyuls|Facelinidae|6|a|#f39a3a||#ffffff|#e9853a|none|med:R|Éolide orangée aux longs cérates, liseré blanc sur le dos.
+o1419073|Dondice trainitoi||Myrrhinidae||a|||||gen|med:U:6|
+o597100|Doridomorpha gardineri||Doridomorphidae||d|||||gen|indo:VR:1 phil:C:31 mal:U:4 thai:R:2|
+o139520|Doriopsilla areolata||Dendrodorididae||d|||||gen|med:U:11 atl:C:70|
+o533888|Doriopsilla miniata||Dendrodorididae||d|||||gen|atl:E:1|
+o599827|Doriopsilla nigrocera||Dendrodorididae||d|||||gen|red:E:1|
+o139521|Doriopsilla pelseneeri||Dendrodorididae||d|||||gen|med:VR:1 atl:C:19|
+o537051|Doriopsilla rarispinosa||Dendrodorididae||d|||||gen|med:C:49|
+o549641|Doriopsis granulosa||Dorididae||d|||||gen|phil:R:5|
+o761890|Doriopsis pecten||Dorididae||d|||||gen|indo:VR:1 phil:U:18 mal:VR:1 thai:U:6|
+dorip_atro|Doriprismatica atromarginata|Doris à bord noir|Chromodorididae|7|d|#fff2a8|#111111|#fff2a8||none|med:R:2 red:C indo:C:715 phil:C:273 mal:C:52 thai:C:83|Jaune pâle avec un liseré noir sur le bord ondulé du manteau.
+o1264646|Doriprismatica balut||Chromodorididae||d|||||gen|indo:C:39 phil:C:27|
+o597384|Doriprismatica paladentata||Chromodorididae||d|||||gen|indo:R:5 phil:U:7|
+o597385|Doriprismatica plumbea||Chromodorididae||d|||||gen|red:E:1|
+o1264647|Doriprismatica rossi||Chromodorididae||d|||||gen|red:R:2|
+o597381|Doriprismatica sibogae||Chromodorididae||d|||||gen|indo:VR:1 phil:VR:1|
+o597382|Doriprismatica stellata||Chromodorididae||d|||||gen|indo:C:51 phil:R:5 mal:C:12 thai:VR:1|
+o597386|Doriprismatica tibboeli||Chromodorididae||d|||||gen|indo:U:10|
+o1495386|Doris adrianae||Dorididae||d|||||gen|atl:U:8|
+o1760259|Doris berghi||Dorididae||d|||||gen|atl:R:2|
+o139616|Doris bertheloti||Dorididae||d|||||gen|med:U:8|
+o549227|Doris immonda||Dorididae||d|||||gen|indo:VR:1 phil:VR:1 thai:R:2|
+o139618|Doris marmorata||Dorididae||d|||||gen|med:R:2|
+o594426|Doris nucleola||Dorididae||d|||||gen|phil:R:5|
+o139620|Doris ocelligera||Dorididae||d|||||gen|med:U:30 atl:R:4|
+o1791559|Doris poddubetskaiae||Dorididae||d|||||gen|indo:U:12|
+doris_ps|Doris pseudoargus|Doris tuberculée|Dorididae|10|d|#e7c27a||#a5612d||spots|med:U atl:C|Grande doris jaune-orangé marbrée de brun, couverte de tubercules.
+o139622|Doris sticta||Dorididae||d|||||gen|med:VR:1 atl:R:5|
+o139623|Doris verrucosa||Dorididae||d|||||gen|med:C:133 atl:C:286|
+o872699|Doris viridis||Dorididae||d|||||gen|phil:R:2|
+o139627|Doto arteoi||Dotidae||a|||||gen|atl:E:1|
+o599234|Doto bella||Dotidae||a|||||gen|indo:U:11|
+o139628|Doto cervicenigra||Dotidae||a|||||gen|med:U:33 indo:R:2 phil:VR:1|
+o139631|Doto coronata||Dotidae||a|||||gen|med:U:13 atl:U:10|
+o139633|Doto cuspidata||Dotidae||a|||||gen|atl:E:1|
+o139635|Doto eireana||Dotidae||a|||||gen|atl:R:2|
+o139637|Doto floridicola||Dotidae||a|||||gen|med:C:51 atl:R:2|
+o139639|Doto fragaria||Dotidae||a|||||gen|med:R:5|
+o139640|Doto fragilis||Dotidae||a|||||gen|atl:U:15|
+o139641|Doto furva||Dotidae||a|||||gen|atl:R:6|
+o850131|Doto greenamyeri||Dotidae||a|||||gen|indo:C:176 phil:VR:1|
+o847765|Doto japonica||Dotidae||a|||||gen|phil:R:2|
+o139644|Doto koenneckeri||Dotidae||a|||||gen|med:C:41|
+o139645|Doto lemchei||Dotidae||a|||||gen|atl:R:2|
+o182733|Doto maculata||Dotidae||a|||||gen|atl:E:1|
+o139647|Doto millbayana||Dotidae||a|||||gen|med:R:2 atl:R:5|
+o182730|Doto onusta||Dotidae||a|||||gen|atl:U:8|
+o458630|Doto orcha||Dotidae||a|||||gen|red:R:3 indo:VR:1 phil:VR:1|
+o139649|Doto paulinae||Dotidae||a|||||gen|med:R:5|
+o139650|Doto pinnatifida||Dotidae||a|||||gen|atl:C:21|
+o532765|Doto pita||Dotidae||a|||||gen|indo:R:2 phil:VR:1|
+o761933|Doto racemosa||Dotidae||a|||||gen|indo:U:8 phil:R:4|
+o599559|Doto rosacea||Dotidae||a|||||gen|indo:U:9|
+o139653|Doto rosea||Dotidae||a|||||gen|atl:R:2 indo:VR:1|
+o139655|Doto tuberculata||Dotidae||a|||||gen|atl:E:1|
+o599560|Doto ussi||Dotidae||a|||||gen|indo:C:142 phil:C:76 mal:VR:1|
+edmund|Edmundsella pedata|Flabelline pourpre|Flabellinidae|3|a|#a12bb5||#ffffff|#9c1fb0|none|med:C:984 atl:C:113|Pourpre intense, cérates à pointes blanches.
+o534076|Embletonia gracilis||Embletoniidae||a|||||gen|indo:U:8 phil:U:17 mal:VR:1|
+o141638|Embletonia pulchra||Embletoniidae||a|||||gen|atl:R:3|
+o599569|Eubranchopsis virginalis||Eubranchidae||a|||||gen|indo:C:62 phil:R:5 thai:R:2|
+o404967|Eubranchus mandapamensis||Eubranchidae||a|||||gen|red:VR:1 indo:C:54 phil:U:16 thai:R:3|
+o835445|Eubranchus ocellatus||Eubranchidae||a|||||gen|red:VR:1 indo:C:40 phil:R:4 thai:C:8|
+o139771|Eubranchus tricolor||Eubranchidae||a|||||gen|atl:E:1|
+o139907|Facelina annulicornis||Facelinidae||a|||||gen|med:C:84 atl:U:15|
+facelina_a|Facelina auriculata|Faceline auriculée|Facelinidae|4|a|#f3d6c7||#ffffff|#e45d77|none|med:C:140 atl:C:82|Translucide, cérates rosés à rouges, longs tentacules.
+o139908|Facelina bostoniensis||Facelinidae||a|||||gen|med:R:2 atl:U:14|
+o764911|Facelina bourailli||Facelinidae||a|||||gen|indo:U:12 phil:U:7 thai:R:3|
+o139910|Facelina dubia||Facelinidae||a|||||gen|med:C:47|
+o139911|Facelina fusca||Facelinidae||a|||||gen|med:R:4|
+o139914|Facelina rubrovittata||Facelinidae||a|||||gen|med:C:214 atl:R:6|
+o139917|Facelina vicina||Facelinidae||a|||||gen|med:C:166|
+o139918|Facelinopsis marioni||Facelinidae||a|||||gen|med:C:59 atl:U:15|
+o139939|Favorinus blianus||Facelinidae||a|||||gen|atl:U:10|
+o139940|Favorinus branchialis||Facelinidae||a|||||gen|med:C:118 atl:C:33|
+o599288|Favorinus japonicus||Facelinidae||a|||||gen|red:U:5 indo:C:61 phil:C:41|
+o599289|Favorinus mirabilis||Facelinidae||a|||||gen|red:U:5 indo:C:101 phil:C:80 mal:R:2 thai:C:9|
+o599290|Favorinus pacificus||Facelinidae||a|||||gen|indo:R:4 phil:R:2|
+o599253|Favorinus tsuruganus||Facelinidae||a|||||gen|red:R:3 indo:C:174 phil:C:216 mal:C:10 thai:U:5|
+o139941|Favorinus vitreus||Facelinidae||a|||||gen|med:R:3 atl:VR:1|
+o597516|Felimare bilineata||Chromodorididae||d|||||gen|med:C:46 atl:C:40|
+o597543|Felimare cantabrica||Chromodorididae||d|||||gen|med:R:3 atl:C:218|
+o597820|Felimare fontandraui||Chromodorididae||d|||||gen|med:C:297 atl:C:17|
+o597822|Felimare gasconi||Chromodorididae||d|||||gen|med:U:10|
+o597533|Felimare orsinii||Chromodorididae||d|||||gen|med:C:217 atl:C:23|
+fel_pic|Felimare picta|Doris peinte|Chromodorididae|12|d|#1a3fa8|#ffd400|#ffd400||lines|med:C:526 atl:C:66|Grande doris bleu sombre striée de lignes jaunes, bord du manteau jaune.
+fel_tri|Felimare tricolor|Doris tricolore|Chromodorididae|3|d|#1f5be0|#ffd23f|#ffffff||stripes|med:C:904 atl:C:110|Bleue avec une ligne médiane blanche et un liseré jaune.
+fel_vil|Felimare villafranca|Doris de Villefranche|Chromodorididae|4|d|#1d4fd1|#ffe066|#ffffff||lines|med:C:293 atl:C:143|Petite doris bleue avec lignes blanches et jaunes, bordure jaune.
+o597414|Felimida binza||Chromodorididae||d|||||gen|med:C:174 atl:U:8|
+felimida_kro|Felimida krohni|Doris de Krohn|Chromodorididae|2.5|d|#5a72f0|#ff8c1a|#ffffff||lines|med:R:3 atl:U:15|Bleu violacé, bord orange vif, lignes blanches longitudinales.
+o597449|Felimida luteopunctata||Chromodorididae||d|||||gen|med:VR:1 atl:U:11|
+o597403|Felimida luteorosea||Chromodorididae||d|||||gen|med:C:167 atl:C:81|
+o597409|Felimida purpurea||Chromodorididae||d|||||gen|med:U:7 atl:C:19|
+o139942|Fiona pinnata||Fionidae||a|||||gen|med:R:5 indo:R:2|
+flab_aff|Flabellina affinis|Flabelline mauve|Flabellinidae|4|a|#c04fc8||#ffe6ff|#b13cc0|none|med:C:1073 atl:C:45|Corps et cérates violet-mauve, pointes des cérates plus claires. Très fréquente sur les hydraires Eudendrium.
+o828315|Gargamella perezi||Discodorididae||d|||||gen|med:R:2 atl:R:2|
+o1791544|Gargamella rosi||Discodorididae||d|||||gen|med:U:6 atl:C:35|
+o139580|Geitodoris planata||Discodorididae||d|||||gen|atl:C:52|
+o139581|Geitodoris portmanni||Discodorididae||d|||||gen|med:U:11|
+glaucus|Glaucus atlanticus|Dragon bleu|Glaucidae|3|a|#3a7dff||#e0f0ff|#1f5be0|none|med:U:15 atl:U:7 red:E indo:E phil:E mal:E thai:E|Éolide pélagique qui flotte à la surface : une rencontre exceptionnelle en plongée.
+o1264645|Glossodoris acosti||Chromodorididae||d|||||gen|indo:C:103 phil:C:94 mal:U:7|
+o1264644|Glossodoris andersonae||Chromodorididae||d|||||gen|red:U:5|
+o1264642|Glossodoris buko||Chromodorididae||d|||||gen|indo:C:82 phil:C:80 mal:C:12 thai:VR:1|
+glosso_cinc|Glossodoris cincta|Glossodoris ceinturée|Chromodorididae|6|d|#a8c8e0|#3a5ad0|#ffffff||none|med:VR:1 red:U:4 indo:C:145 phil:C:87 mal:C:11 thai:C:15|Gris-bleu, bord ondulé ceinturé de bleu et blanc.
+o559949|Glossodoris hikuerensis||Chromodorididae||d|||||gen|red:C:42 indo:C:97 phil:U:20 mal:C:10 thai:C:11|
+o1264380|Glossodoris kahlbrocki||Chromodorididae||d|||||gen|red:U:5|
+o458632|Glossodoris kophos||Chromodorididae||d|||||gen|indo:R:3|
+o559938|Glossodoris misakinosibogae||Chromodorididae||d|||||gen|phil:E:1|
+o527355|Glossodoris pallida||Chromodorididae||d|||||gen|med:VR:1 indo:C:34 phil:C:31 mal:R:2 thai:C:12|
+o559960|Glossodoris rufomarginata||Chromodorididae||d|||||gen|med:VR:1 indo:C:168 phil:C:128 mal:C:21 thai:C:20|
+o225518|Godiva quadricolor||Myrrhinidae||a|||||gen|med:U:11|
+o599292|Godiva rachelae||Myrrhinidae||a|||||gen|indo:R:6|
+o597346|Goniobranchus albonares||Chromodorididae||d|||||gen|indo:C:59 phil:U:23 mal:U:7|
+o565620|Goniobranchus albopunctatus||Chromodorididae||d|||||gen|indo:C:33 phil:C:31 thai:R:3|
+o597347|Goniobranchus alius||Chromodorididae||d|||||gen|indo:R:4 phil:R:2 mal:VR:1 thai:C:8|
+goniobr_ann|Goniobranchus annulatus|Doris annelée|Chromodorididae|5|d|#f6efe8|#ff8a00|#7a3ac0||rings|med:U:31 red:C:22 indo:R:2 phil:VR:1 mal:U:4 thai:C:74|Blanche à anneaux violets, bordure orange.
+o597349|Goniobranchus aureomarginatus||Chromodorididae||d|||||gen|phil:E:1|
+o597350|Goniobranchus aureopurpureus||Chromodorididae||d|||||gen|indo:C:62 phil:R:6 mal:U:5 thai:U:5|
+o1307823|Goniobranchus bombayanus||Chromodorididae||d|||||gen|thai:U:7|
+o597354|Goniobranchus charlottae||Chromodorididae||d|||||gen|red:C:9|
+gon_coi|Goniobranchus coi|Doris de Coi|Chromodorididae|5|d|#7a5a3a|#c9b8ff|#ffffff||lines|med:U:9 indo:C:364 phil:C:215 mal:C:106 thai:C:25|Brune à réseau blanc, bord violet très ondulé.
+o597330|Goniobranchus collingwoodi||Chromodorididae||d|||||gen|indo:C:133 phil:C:35 mal:VR:1|
+o597355|Goniobranchus conchyliatus||Chromodorididae||d|||||gen|indo:U:10 thai:C:13|
+o597332|Goniobranchus decorus||Chromodorididae||d|||||gen|indo:U:12 phil:U:16 mal:VR:1 thai:R:3|
+o1561406|Goniobranchus fabulus||Chromodorididae||d|||||gen|indo:U:12 phil:C:26 mal:R:3|
+gon_fidelis|Goniobranchus fidelis|Doris fidèle|Chromodorididae|3|d|#ff2a6a|#ffd400|#ffffff||spots|med:VR:1 red:U:4 indo:C:220 phil:C:203 mal:C:46 thai:C:52|Rouge rosé à bord jaune.
+o597357|Goniobranchus galactos||Chromodorididae||d|||||gen|phil:E:1|
+o597335|Goniobranchus geminus||Chromodorididae||d|||||gen|red:C:15 indo:C:62 mal:VR:1 thai:C:58|
+o597336|Goniobranchus geometricus||Chromodorididae||d|||||gen|indo:C:504 phil:C:411 mal:C:76 thai:C:28|
+o597358|Goniobranchus gleniei||Chromodorididae||d|||||gen|indo:VR:1 thai:C:9|
+o597338|Goniobranchus hintuanensis||Chromodorididae||d|||||gen|indo:C:497 phil:C:199 mal:U:5 thai:U:5|
+gon_kuniei|Goniobranchus kuniei|Doris de Kunie|Chromodorididae|5|d|#d9b8ff|#2a3fd0|#5a2aa0||spots|med:R:2 indo:C:327 phil:C:246 mal:C:70 thai:U:7|Lilas à taches violettes, bord bleu.
+o597360|Goniobranchus lekker||Chromodorididae||d|||||gen|phil:E:1|
+o833143|Goniobranchus leopardus||Chromodorididae||d|||||gen|med:R:2 indo:C:202 phil:C:70 mal:C:43 thai:C:13|
+o597365|Goniobranchus obsoletus||Chromodorididae||d|||||gen|med:U:17 red:U:4|
+o597340|Goniobranchus preciosus||Chromodorididae||d|||||gen|indo:C:166 phil:C:107 mal:R:3 thai:R:2|
+o1264382|Goniobranchus pseudodecorus||Chromodorididae||d|||||gen|red:C:17|
+gon_ret|Goniobranchus reticulatus|Doris réticulée|Chromodorididae|5|d|#ffd8c8|#ffffff|#e3262a||lines|indo:C:124 phil:C:93 mal:C:50 thai:U:7|Rose pâle à réseau rouge.
+o597342|Goniobranchus roboi||Chromodorididae||d|||||gen|indo:U:12 phil:R:6 thai:VR:1|
+o597370|Goniobranchus rubrocornutus||Chromodorididae||d|||||gen|indo:R:5 phil:U:16 mal:R:3 thai:VR:1|
+o597371|Goniobranchus rufomaculatus||Chromodorididae||d|||||gen|indo:U:15 phil:U:14 mal:VR:1 thai:R:3|
+o597372|Goniobranchus setoensis||Chromodorididae||d|||||gen|indo:C:26 phil:C:25 mal:U:6 thai:U:4|
+o597343|Goniobranchus sinensis||Chromodorididae||d|||||gen|indo:R:6 phil:R:2 mal:U:5 thai:C:19|
+o597373|Goniobranchus tennentanus||Chromodorididae||d|||||gen|thai:E:1|
+o597374|Goniobranchus tinctorius||Chromodorididae||d|||||gen|red:R:3 indo:U:15 phil:U:17 mal:R:2 thai:VR:1|
+o597375|Goniobranchus trimarginatus||Chromodorididae||d|||||gen|phil:VR:1 mal:R:2 thai:C:31|
+o597377|Goniobranchus tumuliferus||Chromodorididae||d|||||gen|mal:VR:1 thai:R:2|
+o597344|Goniobranchus verrieri||Chromodorididae||d|||||gen|red:C:7 indo:C:114 phil:C:166 mal:C:12 thai:U:4|
+o597345|Goniobranchus vibratus||Chromodorididae||d|||||gen|phil:E:1|
+o1719455|Goniodoridella geminae||Goniodorididae||d|||||gen|indo:U:7 phil:U:15 thai:R:2|
+o1723425|Goniodoridella picoensis||Goniodorididae||d|||||gen|med:C:209|
+o533842|Goniodoridella savignyi||Goniodorididae||d|||||gen|red:R:3 indo:C:26 phil:U:14 mal:VR:1 thai:U:5|
+goniodoris|Goniodoris castanea|Goniodoris châtaigne|Goniodorididae|3|d|#8a4a2a||#ffffff||spots|med:R atl:R|Brun châtaigne moucheté de blanc, sur les ascidies.
+o458459|Goslineria callosa||Dorididae||d|||||gen|phil:E:1|
+greilada|Greilada elegans|Greilada élégante|Polyceridae|4|d|#ff8a00||#2a6cff|#ff8a00|spots|med:VR atl:R|Orange vif tachetée de bleu.
+o533866|Gymnodoris alba||Polyceridae||d|||||gen|red:VR:1 indo:U:10 phil:U:7 mal:U:4 thai:R:3|
+gymno_aurita|Gymnodoris aurita|Gymnodoris dorée|Gymnodorididae|5|d|#ffffff||#ff6a00|#ff6a00|spots|indo:C:36 phil:U:13|Blanche translucide à points orange et branchies orange.
+o738462|Gymnodoris bicolor||Polyceridae||d|||||gen|phil:VR:1 mal:R:2 thai:R:2|
+o847840|Gymnodoris brunnea||Polyceridae||d|||||gen|phil:U:14|
+gymnodoris_c|Gymnodoris ceylonica|Gymnodoris de Ceylan|Gymnodorididae|5|d|#ffffff||#ff6a00|#ff6a00|spots|red:C:20 indo:C:38 phil:U:17 mal:U thai:VR:1|Blanche à points orange, prédatrice d'autres limaces.
+o214546|Gymnodoris citrina||Polyceridae||d|||||gen|med:VR:1 red:R:3 indo:U:18 phil:U:12 mal:VR:1 thai:U:4|
+o766696|Gymnodoris crocea||Polyceridae||d|||||gen|indo:R:4 phil:C:50 mal:R:3|
+o1838836|Gymnodoris feyae||Polyceridae||d|||||gen|indo:R:5 phil:R:3|
+o734483|Gymnodoris impudica||Polyceridae||d|||||gen|indo:C:73 phil:C:26 mal:C:22 thai:C:23|
+o214545|Gymnodoris inornata||Polyceridae||d|||||gen|red:VR:1 indo:C:29 phil:U:17 mal:R:3 thai:U:5|
+o1838828|Gymnodoris mariefranceae||Polyceridae||d|||||gen|phil:R:2|
+o558617|Gymnodoris nigricolor||Polyceridae||d|||||gen|indo:VR:1 phil:R:3 mal:VR:1 thai:VR:1|
+o597112|Gymnodoris okinawae||Polyceridae||d|||||gen|indo:R:5 mal:R:2 thai:R:2|
+o567617|Gymnodoris pattani||Polyceridae||d|||||gen|thai:R:2|
+o847843|Gymnodoris pseudobrunnea||Polyceridae||d|||||gen|phil:R:6|
+o597108|Gymnodoris striata||Polyceridae||d|||||gen|med:VR:1 red:C:11 indo:R:3 phil:R:2 thai:R:3|
+o597116|Gymnodoris subflava||Polyceridae||d|||||gen|red:VR:1 indo:R:3 phil:C:25 mal:R:3|
+o1731527|Gymnodoris suggens||Polyceridae||d|||||gen|indo:R:2 phil:VR:1|
+o847841|Gymnodoris tuberculosa||Polyceridae||d|||||gen|indo:R:3 phil:U:21 mal:VR:1|
+o457503|Halgerda albocristata||Discodorididae||d|||||gen|indo:R:3 phil:VR:1|
+o457315|Halgerda bacalusia||Discodorididae||d|||||gen|indo:R:2 thai:C:18|
+halg_batang|Halgerda batangas|Halgerda de Batangas|Discodorididae|3|d|#ffffff||#ff8a00||lines|indo:C:531 phil:C:326 mal:C:48|Blanche à réseau de lignes orange.
+o1666833|Halgerda biqiea||Discodorididae||d|||||gen|red:E:1|
+o599499|Halgerda brunneomaculata||Discodorididae||d|||||gen|indo:VR:1 thai:U:4|
+o599500|Halgerda carlsoni||Discodorididae||d|||||gen|indo:C:55 phil:U:20 mal:U:8 thai:U:5|
+o457316|Halgerda dalanghita||Discodorididae||d|||||gen|indo:VR:1 phil:U:20|
+o457317|Halgerda diaphana||Discodorididae||d|||||gen|phil:E:1|
+o457323|Halgerda fibra||Discodorididae||d|||||gen|phil:E:1|
+o221076|Halgerda formosa||Discodorididae||d|||||gen|thai:R:2|
+o1314369|Halgerda indotessellata||Discodorididae||d|||||gen|indo:R:3 phil:R:6 thai:C:17|
+o457015|Halgerda johnsonorum||Discodorididae||d|||||gen|phil:E:1|
+o1666837|Halgerda mango||Discodorididae||d|||||gen|indo:VR:1 phil:R:3|
+o1666838|Halgerda mesophotica||Discodorididae||d|||||gen|phil:R:2|
+o457016|Halgerda okinawa||Discodorididae||d|||||gen|indo:U:16 phil:VR:1 mal:R:3|
+o457324|Halgerda orstomi||Discodorididae||d|||||gen|phil:E:1|
+o1666841|Halgerda paulayi||Discodorididae||d|||||gen|red:C:22|
+o1666842|Halgerda profunda||Discodorididae||d|||||gen|phil:E:1|
+o221078|Halgerda punctata||Discodorididae||d|||||gen|thai:R:3|
+o1666844|Halgerda scripta||Discodorididae||d|||||gen|phil:R:6|
+o457319|Halgerda stricklandi||Discodorididae||d|||||gen|mal:VR:1 thai:C:47|
+o1666846|Halgerda takipsilim||Discodorididae||d|||||gen|phil:R:2|
+halg_tess|Halgerda tessellata|Halgerda mosaïque|Discodorididae|3|d|#c88a3a||#ffffff||lines|indo:U:8 phil:C:46 mal:U:9 thai:C:29|Orange-brun à mosaïque de lignes blanches.
+o221079|Halgerda wasinensis||Discodorididae||d|||||gen|indo:E:1|
+halg_will|Halgerda willeyi|Halgerda de Willey|Discodorididae|6|d|#ffffff|#ffd400|#111111||lines|red:U:5 indo:C:106 phil:C:70 mal:C:11 thai:U:6|Blanche à réseau de lignes noires, crêtes jaunes.
+o582454|Hallaxa cryptica||Actinocyclidae||d|||||gen|indo:VR:1 phil:R:5|
+o533894|Hallaxa decorata||Actinocyclidae||d|||||gen|red:E:1|
+o582447|Hallaxa elongata||Actinocyclidae||d|||||gen|indo:E:1|
+o599490|Hallaxa fuscescens||Actinocyclidae||d|||||gen|indo:R:5 phil:R:3 thai:R:2|
+o582453|Hallaxa hileenae||Actinocyclidae||d|||||gen|indo:VR:1 phil:U:12 thai:R:2|
+o582446|Hallaxa iju||Actinocyclidae||d|||||gen|indo:U:17 phil:U:19 thai:VR:1|
+o582450|Hallaxa indecora||Actinocyclidae||d|||||gen|red:U:4 indo:VR:1 phil:U:8 thai:VR:1|
+o582449|Hallaxa paulinae||Actinocyclidae||d|||||gen|indo:R:2 phil:VR:1|
+o582445|Hallaxa translucens||Actinocyclidae||d|||||gen|indo:VR:1 phil:R:2|
+o140081|Hancockia uncinata||Hancockiidae||a|||||gen|med:U:22 atl:R:3|
+o599294|Herviella affinis||Facelinidae||a|||||gen|indo:R:2 phil:VR:1 mal:VR:1|
+o599296|Herviella claror||Facelinidae||a|||||gen|indo:R:4 phil:R:2|
+o599300|Herviella yatsui||Facelinidae||a|||||gen|mal:E:1|
+o140101|Heterodoris robusta||Heterodorididae||a|||||gen|atl:E:1|
+o1667300|Hexabranchus giganteus||Hexabranchidae||d|||||gen|indo:VR:1 phil:R:4|
+o1571927|Hexabranchus lacer||Hexabranchidae||d|||||gen|red:VR:1 indo:C:139 phil:C:107 mal:U:9 thai:R:3|
+hexabranchus|Hexabranchus sanguineus|Danseuse espagnole|Hexabranchidae|30|d|#d6202a|#ffffff|#ff6a6a||none|red:C:205 indo:C:87 phil:C:66 mal:C:13 thai:C:13|Le géant rouge, nage en ondulant son manteau, surtout de nuit.
+o1470135|Hoplodoris balbon||Discodorididae||d|||||gen|phil:E:1|
+o578730|Hoplodoris desmoparypha||Discodorididae||d|||||gen|indo:E:1|
+o1470136|Hoplodoris rosans||Discodorididae||d|||||gen|indo:VR:1 phil:U:7|
+o1297840|Hypselodoris alburtuqali||Chromodorididae||d|||||gen|red:R:2|
+hyp_apol|Hypselodoris apolegma|Hypselodoris violette|Chromodorididae|6|d|#c05ae0|#ffffff|#ff8a1a|#ff8a1a|none|indo:C:222 phil:C:205 mal:C:54 thai:R:3|Violet intense, bord blanc, branchies orange.
+o457502|Hypselodoris babai||Chromodorididae||d|||||gen|phil:R:2|
+o457521|Hypselodoris bertschi||Chromodorididae||d|||||gen|phil:E:1|
+o457522|Hypselodoris bollandi||Chromodorididae||d|||||gen|indo:VR:1 phil:C:43 mal:U:4 thai:C:13|
+hyp_bull|Hypselodoris bullockii|Hypselodoris de Bullock|Chromodorididae|5|d|#ff9ed8|#ffffff|#ffd400|#ffd400|none|med:VR:1 indo:C:359 phil:C:192 mal:C:120 thai:C:29|Rose bonbon, rhinophores et branchies jaunes.
+o225515|Hypselodoris capensis||Chromodorididae||d|||||gen|indo:E:1|
+o1297842|Hypselodoris cerisae||Chromodorididae||d|||||gen|indo:VR:1 phil:VR:1 mal:VR:1 thai:VR:1|
+o1297843|Hypselodoris confetti||Chromodorididae||d|||||gen|indo:C:98 phil:U:7 thai:VR:1|
+o565422|Hypselodoris decorata||Chromodorididae||d|||||gen|indo:C:100 phil:C:122 mal:C:18 thai:U:5|
+o560042|Hypselodoris dollfusi||Chromodorididae||d|||||gen|red:R:2 thai:VR:1|
+o209596|Hypselodoris emma||Chromodorididae||d|||||gen|indo:C:166 phil:C:101 mal:C:30 thai:U:5|
+o597871|Hypselodoris ghardaqana||Chromodorididae||d|||||gen|red:R:3 thai:VR:1|
+o565640|Hypselodoris godeffroyana||Chromodorididae||d|||||gen|indo:E:1|
+o457524|Hypselodoris iacula||Chromodorididae||d|||||gen|indo:C:57 phil:U:9 mal:R:3 thai:C:15|
+o1297844|Hypselodoris iba||Chromodorididae||d|||||gen|indo:C:98 phil:U:23 mal:U:5 thai:VR:1|
+hypse_inf|Hypselodoris infucata|Hypselodoris fardée|Chromodorididae|4|d|#5b6fd0|#ffd400|#ffd400|#ff6a2a|spots|med:U:12 red:C:24 indo:C:248 phil:C:56 mal:C:21 thai:C:24|Bleu-gris mouchetée de jaune, branchies et rhinophores rouges.
+o560040|Hypselodoris kaname||Chromodorididae||d|||||gen|indo:U:24 phil:C:24|
+o209599|Hypselodoris kanga||Chromodorididae||d|||||gen|indo:C:134 phil:C:26 mal:U:6 thai:C:10|
+o1297856|Hypselodoris katherinae||Chromodorididae||d|||||gen|indo:C:75 phil:U:15 mal:U:8 thai:C:9|
+o457526|Hypselodoris krakatoa||Chromodorididae||d|||||gen|indo:C:36 phil:C:139 mal:C:14 thai:C:13|
+o1297846|Hypselodoris lacuna||Chromodorididae||d|||||gen|indo:C:39 phil:C:31 mal:U:4|
+o209597|Hypselodoris maculosa||Chromodorididae||d|||||gen|indo:C:129 phil:C:102 mal:C:16 thai:C:16|
+o209601|Hypselodoris maridadilus||Chromodorididae||d|||||gen|red:U:4 indo:U:7 phil:R:2|
+o558302|Hypselodoris maritima||Chromodorididae||d|||||gen|indo:C:29 phil:U:23 mal:U:6 thai:U:6|
+o1297847|Hypselodoris melanesica||Chromodorididae||d|||||gen|indo:R:3|
+o209600|Hypselodoris nigrostriata||Chromodorididae||d|||||gen|red:VR:1 indo:C:65 phil:R:6 thai:C:8|
+o1297848|Hypselodoris paradisa||Chromodorididae||d|||||gen|indo:C:162 phil:C:42 mal:C:12|
+o560038|Hypselodoris peasei||Chromodorididae||d|||||gen|indo:E:1|
+o1297849|Hypselodoris perii||Chromodorididae||d|||||gen|phil:R:4|
+o558363|Hypselodoris placida||Chromodorididae||d|||||gen|thai:E:1|
+o597870|Hypselodoris pulchella||Chromodorididae||d|||||gen|red:C:45 indo:C:70 phil:U:7 mal:U:4 thai:C:110|
+o559984|Hypselodoris purpureomaculosa||Chromodorididae||d|||||gen|indo:U:24 phil:C:101 mal:R:3|
+o457528|Hypselodoris reidi||Chromodorididae||d|||||gen|indo:U:7 phil:C:51 mal:R:3|
+o1297850|Hypselodoris roo||Chromodorididae||d|||||gen|indo:C:290 phil:C:91|
+o1297851|Hypselodoris rositoi||Chromodorididae||d|||||gen|phil:R:4 mal:VR:1|
+o457529|Hypselodoris rudmani||Chromodorididae||d|||||gen|indo:VR:1 thai:U:5|
+o560041|Hypselodoris sagamiensis||Chromodorididae||d|||||gen|indo:U:14 phil:R:3 mal:VR:1 thai:R:3|
+o1297852|Hypselodoris skyleri||Chromodorididae||d|||||gen|indo:R:3 phil:C:37|
+hyp_tryoni|Hypselodoris tryoni|Hypselodoris de Tryon|Chromodorididae|6|d|#4a3fb5|#ffffff|#7a2a1a||spots|med:VR:1 indo:C:945 phil:C:371 mal:C:62 thai:C:71|Bleu violacé à points bruns, bord blanc.
+o1297853|Hypselodoris variobranchia||Chromodorididae||d|||||gen|indo:U:18 phil:C:125 mal:C:46 thai:VR:1|
+o1297854|Hypselodoris violacea||Chromodorididae||d|||||gen|phil:U:22 mal:C:27|
+o560037|Hypselodoris whitei||Chromodorididae||d|||||gen|red:R:3 indo:C:340 phil:C:93 mal:U:7 thai:U:7|
+o1297855|Hypselodoris yarae||Chromodorididae||d|||||gen|red:C:6|
+o561977|Hypselodoris zebrina||Chromodorididae||d|||||gen|thai:C:11|
+o457531|Hypselodoris zephyra||Chromodorididae||d|||||gen|indo:C:528 phil:C:41 thai:R:3|
+o1618236|Idaliadoris bouvieri||Onchidorididae||d|||||gen|med:E:1|
+o1618239|Idaliadoris depressa||Onchidorididae||d|||||gen|med:U:20 atl:R:5|
+o1618234|Idaliadoris neapolitana||Onchidorididae||d|||||gen|med:U:32 atl:VR:1|
+o1340020|Janolus flavoanulatus||Janolidae||a|||||gen|indo:U:21 phil:C:37 mal:VR:1 thai:R:3|
+o140857|Janolus hyalinus||Janolidae||a|||||gen|med:C:76 atl:R:5|
+o1340032|Janolus incrustans||Janolidae||a|||||gen|indo:C:45 phil:U:8 mal:VR:1 thai:VR:1|
+o597102|Janolus mirabilis||Janolidae||a|||||gen|indo:VR:1 phil:R:2|
+o723627|Janolus savinkini||Janolidae||a|||||gen|indo:C:26 phil:C:48 mal:VR:1 thai:VR:1|
+o1340016|Janolus tricellariodes||Janolidae||a|||||gen|indo:R:3 phil:U:20|
+o1646320|Jorunna daoulasi||Discodorididae||d|||||gen|indo:E:1|
+jor_funeb|Jorunna funebris|Doris funèbre|Discodorididae|6|d|#ffffff||#111111||rings|med:VR:1 red:C:10 indo:C:383 phil:C:337 mal:C:77 thai:C:235|Blanche à cercles noirs, branchies noires.
+o1646321|Jorunna hervei||Discodorididae||d|||||gen|indo:R:2 phil:VR:1|
+o534393|Jorunna labialis||Discodorididae||d|||||gen|red:U:4|
+o140165|Jorunna onubensis||Discodorididae||d|||||gen|atl:E:1|
+o533979|Jorunna pantherina||Discodorididae||d|||||gen|phil:R:2|
+o534401|Jorunna pardus||Discodorididae||d|||||gen|phil:E:1|
+jor_parva|Jorunna parva|Lapin de mer|Discodorididae|1.5|d|#ffffff||#111111||spots|red:U:5 indo:C:28 phil:U:9 mal:VR thai:VR|Minuscule « lapin » blanc et duveteux aux rhinophores dressés comme des oreilles.
+o534403|Jorunna ramicola||Discodorididae||d|||||gen|indo:VR:1 phil:U:9|
+o534389|Jorunna rubescens||Discodorididae||d|||||gen|indo:C:245 phil:C:76 mal:R:3 thai:C:10|
+jorunna_t|Jorunna tomentosa|Jorunna tomenteuse|Discodorididae|5|d|#e6d9b8||#8a6a40||spots|med:U:33 atl:C:100|Beige veloutée à petites taches brunes, sur les éponges.
+o850137|Kabeiro christianae||Dotidae||a|||||gen|indo:U:7 phil:U:8 mal:VR:1|
+o850136|Kabeiro phasmida||Dotidae||a|||||gen|indo:R:3 phil:U:7|
+o850134|Kabeiro rubroreticulata||Dotidae||a|||||gen|indo:C:27 phil:R:4 mal:U:4 thai:R:2|
+kalinga|Kalinga ornata|Kalinga ornée|Polyceridae|9|d|#efe6d6||#ff8a1a||spots|indo:R:3 phil:U:17 mal:E thai:E|Très rare, couverte de papilles blanches à pointes orange.
+o599486|Kaloplocamus acutus||Polyceridae||d|||||gen|indo:U:13 phil:U:23 mal:U:7 thai:VR:1|
+o1668370|Kaloplocamus albopunctatus||Polyceridae||d|||||gen|indo:R:4|
+o390175|Kaloplocamus dokte||Polyceridae||d|||||gen|indo:R:2 phil:R:4|
+o390177|Kaloplocamus maru||Polyceridae||d|||||gen|indo:U:9 phil:R:3|
+o390176|Kaloplocamus peludo||Polyceridae||d|||||gen|indo:C:49 phil:U:14|
+kaloplocamus|Kaloplocamus ramosus|Kaloplocamus ramifié|Polyceridae|4|d|#ff8a3a||#ffd0a0|#ffd0a0|spots|med:U:7 indo:VR:1 phil:R:2|Orange translucide à appendices ramifiés, bioluminescent.
+o572091|Leostyletus misakiensis||Eubranchidae||a|||||gen|indo:E:1|
+limacia|Limacia clavigera|Limacie|Polyceridae|2|d|#ffffff||#ff8c00|#ff8c00|spots|med:R:5 atl:C:118|Blanche à papilles terminées d'orange.
+o866500|Limacia iberica||Polyceridae||d|||||gen|med:E:1|
+o1475195|Limacia inesae||Polyceridae||d|||||gen|med:C:53 atl:U:8|
+o754604|Limenandra barnosii||Aeolidiidae||a|||||gen|phil:U:17 thai:VR:1|
+o754607|Limenandra confusa||Aeolidiidae||a|||||gen|indo:C:31 phil:U:12 mal:VR:1 thai:U:5|
+o591275|Limenandra fusiformis||Aeolidiidae||a|||||gen|indo:R:2 phil:U:7|
+o599581|Limenandra nodosa||Aeolidiidae||a|||||gen|med:U:18 red:R:2 indo:U:15 phil:R:5 thai:R:2|
+o754608|Limenandra rosanae||Aeolidiidae||a|||||gen|red:U:5 phil:R:4 thai:R:2|
+o140273|Lomanotus genei||Lomanotidae||a|||||gen|med:VR:1 atl:R:4|
+o140274|Lomanotus marmoratus||Lomanotidae||a|||||gen|atl:E:1|
+o532992|Lomanotus vermiformis||Lomanotidae||a|||||gen|med:VR:1 indo:R:4 phil:U:10 mal:R:3 thai:C:10|
+o1047610|Luisella babai||Samlidae||a|||||gen|med:C:313 atl:U:15|
+o140304|Madrella aurantiaca||Madrellidae||a|||||gen|atl:E:1|
+o597097|Madrella ferruginosa||Madrellidae||a|||||gen|indo:R:3 phil:R:2|
+o534021|Madrella sanguinea||Madrellidae||a|||||gen|indo:E:1|
+o534001|Marianina rosea||Tritoniidae||d|||||gen|indo:R:3 phil:U:9 mal:U:9 thai:VR:1|
+o141730|Marionia blainvillea||Tritoniidae||d|||||gen|med:C:83 atl:U:7|
+o736332|Marionia distincta||Tritoniidae||d|||||gen|indo:R:2 phil:U:14|
+o1292043|Marionia gemmii||Tritoniidae||d|||||gen|med:R:2|
+o599555|Marionia olivacea||Tritoniidae||d|||||gen|indo:R:4 phil:R:3|
+o736335|Marionia pustulosa||Tritoniidae||d|||||gen|phil:E:1|
+o599556|Marionia rubra||Tritoniidae||d|||||gen|red:VR:1 indo:R:2 phil:R:3|
+o1669262|Marioniopsis arborescens||Tritoniidae||d|||||gen|indo:U:10 phil:C:38|
+o1597643|Marioniopsis cyanobranchiata||Tritoniidae||d|||||gen|red:E:1|
+o1669264|Marioniopsis elongoreticulata||Tritoniidae||d|||||gen|med:R:2 indo:U:11 phil:R:6|
+o1669265|Marioniopsis elongoviridis||Tritoniidae||d|||||gen|indo:R:4 phil:R:5|
+o1669266|Marioniopsis hawaiiensis||Tritoniidae||d|||||gen|indo:VR:1 phil:R:6|
+o1669267|Marioniopsis levis||Tritoniidae||d|||||gen|red:C:8 indo:R:2|
+o1669271|Marioniopsis viridescens||Tritoniidae||d|||||gen|red:U:5 indo:VR:1 phil:U:8|
+o1036110|Martadoris amakusana||Polyceridae||d|||||gen|indo:R:3 phil:VR:1 thai:R:3|
+o1036111|Martadoris limaciformis||Polyceridae||d|||||gen|med:VR:1 red:C:19 indo:R:3 phil:U:7 mal:R:2|
+o1036118|Martadoris mediterranea||Polyceridae||d|||||gen|med:E:1|
+o221065|Melibe bucephala||Tethydidae||d|||||gen|med:VR:1 indo:VR:1|
+o708806|Melibe colemani||Tethydidae||d|||||gen|red:U:5 indo:U:18 phil:C:96 mal:U:6|
+o708807|Melibe coralophilia||Tethydidae||d|||||gen|indo:U:7 phil:C:26|
+o388315|Melibe digitata||Tethydidae||d|||||gen|indo:VR:1 phil:C:54|
+o593362|Melibe engeli||Tethydidae||d|||||gen|red:C:6 indo:U:13 phil:C:45|
+o593363|Melibe japonica||Tethydidae||d|||||gen|phil:E:1|
+o593358|Melibe megaceras||Tethydidae||d|||||gen|red:VR:1 indo:R:5 phil:R:4|
+o708808|Melibe papillosa||Tethydidae||d|||||gen|indo:U:10 phil:U:10|
+o221064|Melibe pilosa||Tethydidae||d|||||gen|indo:U:7 phil:R:3 mal:U:4 thai:U:4|
+o388317|Melibe tuberculata||Tethydidae||d|||||gen|phil:R:3|
+melibe_v|Melibe viridis|Mélibée verte|Tethydidae|10|d|#8fa86a||#5f7a3e||spots|med:U:21 red:U:5 indo:C:126 phil:C:71 mal:U:8 thai:C:9|Grand capuchon buccal en forme de filet, corps vert-brun à cérates foliacés.
+o597877|Mexichromis aurora||Chromodorididae||d|||||gen|indo:C:28 phil:U:18 mal:U:5 thai:R:2|
+o558358|Mexichromis festiva||Chromodorididae||d|||||gen|indo:R:2 mal:R:2 thai:R:2|
+o458634|Mexichromis katalexis||Chromodorididae||d|||||gen|indo:U:7 mal:VR:1 thai:VR:1|
+o597878|Mexichromis lemniscata||Chromodorididae||d|||||gen|phil:R:2|
+o533928|Mexichromis macropus||Chromodorididae||d|||||gen|indo:R:5 phil:VR:1|
+o558352|Mexichromis mariei||Chromodorididae||d|||||gen|indo:C:143 phil:U:22 mal:U:8 thai:U:7|
+mexi_multi|Mexichromis multituberculata|Mexichromis tuberculée|Chromodorididae|4|d|#f3b6e0|#ffd400|#c050a0||spots|indo:C:493 phil:C:94 mal:U:9 thai:C:18|Rose à tubercules violets, bord jaune.
+o597884|Mexichromis pusilla||Chromodorididae||d|||||gen|red:VR:1 indo:C:34 phil:C:48 mal:U:9 thai:C:14|
+o597887|Mexichromis similaris||Chromodorididae||d|||||gen|indo:U:10 phil:R:6|
+o597888|Mexichromis trilineata||Chromodorididae||d|||||gen|indo:C:323 phil:C:133 mal:C:17 thai:U:6|
+o597461|Miamira alleni||Chromodorididae||d|||||gen|indo:U:8 phil:C:72 mal:R:3|
+o571919|Miamira flavicostata||Chromodorididae||d|||||gen|indo:U:11 phil:VR:1|
+o597462|Miamira magnifica||Chromodorididae||d|||||gen|indo:U:23 phil:VR:1|
+o597463|Miamira miamirana||Chromodorididae||d|||||gen|red:R:2 indo:C:66 phil:C:65 thai:VR:1|
+o597466|Miamira moloch||Chromodorididae||d|||||gen|indo:R:4 phil:U:7 mal:VR:1|
+o567583|Miamira sinuata||Chromodorididae||d|||||gen|indo:C:87 phil:C:59 mal:C:13 thai:C:18|
+o607781|Moridilla brockii||Facelinidae||a|||||gen|indo:C:48 phil:C:33 mal:U:6 thai:C:11|
+o1568876|Murphydoris adusta||Goniodorididae||d|||||gen|indo:C:40 phil:C:34 mal:R:2 thai:R:3|
+o1568877|Murphydoris cobbi||Goniodorididae||d|||||gen|indo:U:13 phil:U:11 mal:R:2 thai:R:3|
+o1568878|Murphydoris maracabranchia||Goniodorididae||d|||||gen|phil:R:5|
+o1568880|Murphydoris puncticulata||Goniodorididae||d|||||gen|indo:VR:1 phil:U:9|
+o761271|Myja longicornis||Facelinidae||a|||||gen|indo:R:5 phil:R:2 thai:R:3|
+o1748739|Naisdoris aurornata||Goniodorididae||d|||||gen|phil:R:2|
+o1723342|Naisdoris liklik||Goniodorididae||d|||||gen|indo:U:15 phil:R:6 thai:VR:1|
+o1748743|Naisdoris vitiligata||Goniodorididae||d|||||gen|indo:C:33 phil:U:12|
+o458156|Nembrotha aurea||Polyceridae||d|||||gen|indo:U:22|
+nem_chamb|Nembrotha chamberlaini|Nembrotha de Chamberlain|Polyceridae|8|d|#1a7a5a||#ff6a1a|#ff6a1a|lines|indo:C:240 phil:C:602 mal:C:14|Verte à motifs orange et noirs.
+nem_crist|Nembrotha cristata|Nembrotha à crête|Polyceridae|10|d|#0a0a0a||#1fd04a|#1fd04a|spots|indo:C:567 phil:C:356 mal:C:63 thai:VR:1|Noire couverte de pustules vert fluo.
+nem_kuba|Nembrotha kubaryana|Nembrotha de Kubary|Polyceridae|10|d|#0f2a1a||#30d060|#ff4a1a|lines|indo:C:595 phil:C:662 mal:C:184 thai:C:27|Noire à lignes vertes fluo, rhinophores et branchies rouges.
+nem_lineo|Nembrotha lineolata|Nembrotha lignée|Polyceridae|8|d|#efe6d6||#5a3a2a|#7a2aa0|lines|med:R:2 indo:C:134 phil:C:439 mal:C:57 thai:U:5|Crème à fines lignes brunes.
+o527326|Nembrotha livingstonei||Polyceridae||d|||||gen|indo:C:30 phil:C:41 mal:VR:1 thai:VR:1|
+o1883902|Nembrotha lorosae||Polyceridae||d|||||gen|indo:R:4 phil:R:2|
+nembrotha_meg|Nembrotha megalocera|Nembrotha de mer Rouge|Polyceridae|8|d|#2f6b3a||#ff8a00|#ff4a1a|spots|red:C:45|Verte à taches orange, propre à la mer Rouge.
+nem_milleri|Nembrotha milleri|Nembrotha de Miller|Polyceridae|6|d|#0a3a2a||#ff8a1a|#ff4a1a|spots|indo:C:99 phil:C:360 mal:C:67 thai:U:6|Vert très sombre ponctué d'orange.
+o527329|Nembrotha mullineri||Polyceridae||d|||||gen|indo:U:23 phil:C:92 mal:U:4|
+nem_purp|Nembrotha purpureolineata|Nembrotha à lignes pourpres|Polyceridae|6|d|#f3eee8||#8a3ab0|#8a3ab0|lines|med:VR:1 indo:C:222 phil:U:9 mal:R:3|Blanche à lignes pourpres.
+o1528383|Nemesignis banyulensis||Myrrhinidae||a|||||gen|med:C:274 atl:C:26|
+o225545|Notobryon wardi||Scyllaeidae||a|||||gen|red:R:3 indo:C:128 phil:C:24 mal:VR:1 thai:VR:1|
+o531085|Notodoris citrina||Aegiridae||d|||||gen|indo:R:5 phil:U:8 mal:R:3 thai:R:2|
+o531087|Notodoris gardineri||Aegiridae||d|||||gen|med:R:3 indo:C:141 phil:U:17 mal:U:9|
+notodoris|Notodoris minor|Notodoris mineure|Aegiridae|8|d|#ffd400||#111111||lines|med:VR:1 red:R indo:C:62 phil:C:41 mal:C:16|Jaune citron épaisse avec motifs noirs, grandes protections branchiales.
+o531091|Notodoris serenae||Aegiridae||d|||||gen|med:U:11 indo:C:63 phil:C:34 mal:C:15 thai:VR:1|
+o826899|Noumeaella africana||Facelinidae||a|||||gen|phil:E:1|
+o872615|Noumeaella isa||Facelinidae||a|||||gen|indo:U:12 phil:R:5|
+o872487|Noumeaella rehderi||Facelinidae||a|||||gen|indo:C:81 phil:U:22 thai:VR:1|
+o827532|Nudibranchus exiguus||Eubranchidae||a|||||gen|atl:R:6|
+o140035|Okenia aspersa||Goniodorididae||d|||||gen|med:VR:1 atl:R:2|
+okenia|Okenia elegans|Okénie élégante|Goniodorididae|5|d|#ff7aa8||#ffd400|#ffd400|spots|med:R:4 atl:R:3|Rose vif avec appendices bordés de jaune.
+o140040|Okenia mediterranea||Goniodorididae||d|||||gen|med:U:6 atl:R:2|
+o1723483|Okenia nodosa||Goniodorididae||d|||||gen|atl:C:25|
+o156274|Okenia pulchella||Goniodorididae||d|||||gen|med:U:9|
+o458298|Okenia rhinorma||Goniodorididae||d|||||gen|indo:R:4 phil:U:9|
+onchidoris|Onchidoris bilamellata|Onchidoris à deux lamelles|Onchidorididae|3|d|#f0e3c8||#6b4d2e||spots|atl:U:9|Crème marbrée de brun, couverte de tubercules, mange les balanes.
+o140640|Onchidoris muricata||Onchidorididae||d|||||gen|med:VR:1 atl:U:10|
+o182807|Palio dubia||Polyceridae||d|||||gen|med:VR:1 atl:R:2|
+o1699344|Palio gaeli||Polyceridae||d|||||gen|indo:VR:1 phil:VR:1|
+o182808|Palio nothus||Polyceridae||d|||||gen|atl:U:9|
+o578956|Paradoris erythraeensis||Discodorididae||d|||||gen|red:VR:1 indo:VR:1 phil:R:2 thai:VR:1|
+o1472653|Paradoris hypocrita||Discodorididae||d|||||gen|red:C:17|
+o139586|Paradoris indecora||Discodorididae||d|||||gen|med:U:24|
+o579068|Paradoris liturata||Discodorididae||d|||||gen|red:VR:1 indo:C:42 phil:U:15 mal:U:5|
+o1048139|Paraflabellina gabinierei||Flabellinidae||a|||||gen|med:C:107|
+paraflab|Paraflabellina ischitana|Flabelline d'Ischia|Flabellinidae|4|a|#d68fd9||#ffffff|#e07a1f|none|med:C:510 atl:C:17|Corps rose lilas transparent, cérates orange à pointes blanches.
+o1663401|Pelagella albopunctata||Goniodorididae||d|||||gen|indo:U:21 phil:R:4|
+o1723486|Pelagella aspersa||Goniodorididae||d|||||gen|indo:R:4 phil:R:5|
+o1663408|Pelagella balanoyensis||Goniodorididae||d|||||gen|phil:E:1|
+o1663340|Pelagella castanea||Goniodorididae||d|||||gen|med:U:24 atl:C:17 indo:R:2|
+o1723491|Pelagella felis||Goniodorididae||d|||||gen|indo:R:4 phil:R:3|
+o1663414|Pelagella joubini||Goniodorididae||d|||||gen|red:R:2 indo:U:7 phil:U:7 mal:R:3|
+o1663409|Pelagella longicornis||Goniodorididae||d|||||gen|red:VR:1 indo:U:7 phil:C:29|
+o1663411|Pelagella scottjohnsoni||Goniodorididae||d|||||gen|phil:E:1|
+peltodoris|Peltodoris atromaculata|Doris dalmatienne|Discodorididae|8|d|#f4efe6||#2a1f1a||spots|med:C:1403 atl:C:42|Blanche tachée de brun-noir, presque toujours sur l'éponge Petrosia.
+o578708|Peltodoris murrea||Discodorididae||d|||||gen|indo:R:2 phil:R:2 thai:R:3|
+o874537|Peltodoris rubra||Discodorididae||d|||||gen|indo:R:3 phil:VR:1 mal:VR:1 thai:U:4|
+o458464|Pharodoris philippinensis||Dorididae||d|||||gen|indo:R:2 phil:R:4|
+o578327|Phidiana salaamica||Facelinidae||a|||||gen|phil:E:1|
+o599550|Phyllidia alyta||Phyllidiidae||d|||||gen|indo:VR:1 thai:C:11|
+o536635|Phyllidia babai||Phyllidiidae||d|||||gen|indo:C:56 phil:U:16 mal:R:2|
+o536632|Phyllidia carlsonhoffi||Phyllidiidae||d|||||gen|med:R:4 indo:U:19 phil:R:3 mal:R:2 thai:VR:1|
+phyllidia_c|Phyllidia coelestis|Phyllidie céleste|Phyllidiidae|5|d|#3a7dd8||#ffd23f||lines|med:VR:1 indo:C:296 phil:C:363 mal:C:122 thai:C:55|Bleu ciel avec bandes noires et tubercules jaunes.
+o536617|Phyllidia elegans||Phyllidiidae||d|||||gen|med:U:10 red:U:4 indo:C:379 phil:C:353 mal:C:117 thai:C:162|
+o536631|Phyllidia exquisita||Phyllidiidae||d|||||gen|red:VR:1 indo:C:71 phil:C:48 mal:U:7 thai:U:6|
+phyllidia_f|Phyllidia flava|Phyllidie jaune|Phyllidiidae|4|d|#ffd23f||#ffffff||spots|med:C:134|Jaune à tubercules blancs, l'une des rares phyllidies méditerranéennes.
+o1822617|Phyllidia fontjei||Phyllidiidae||d|||||gen|indo:R:3|
+o537014|Phyllidia guamensis||Phyllidiidae||d|||||gen|mal:E:1|
+o536580|Phyllidia haegeli||Phyllidiidae||d|||||gen|indo:R:5 phil:U:10 mal:U:5|
+o536573|Phyllidia larryi||Phyllidiidae||d|||||gen|phil:E:1|
+o536633|Phyllidia madangensis||Phyllidiidae||d|||||gen|med:R:2 indo:R:4|
+o536579|Phyllidia marindica||Phyllidiidae||d|||||gen|indo:U:20 phil:VR:1 mal:VR:1 thai:C:46|
+o536714|Phyllidia monacha||Phyllidiidae||d|||||gen|thai:E:1|
+o536618|Phyllidia multifaria||Phyllidiidae||d|||||gen|red:C:60 thai:VR:1|
+o536625|Phyllidia multituberculata||Phyllidiidae||d|||||gen|indo:R:3 thai:U:5|
+phyllidia_o|Phyllidia ocellata|Phyllidie ocellée|Phyllidiidae|5|d|#ffd23f||#111111||rings|red:R:3 indo:C:709 phil:C:364 mal:C:106 thai:C:145|Jaune à ocelles noirs cerclés de blanc.
+o1822618|Phyllidia ovata||Phyllidiidae||d|||||gen|indo:R:3 phil:VR:1 mal:VR:1|
+o536615|Phyllidia picta||Phyllidiidae||d|||||gen|red:VR:1 indo:C:265 phil:C:191 mal:C:49 thai:C:87|
+o536637|Phyllidia polkadotsa||Phyllidiidae||d|||||gen|indo:U:18 phil:C:54 mal:VR:1 thai:U:5|
+o537013|Phyllidia rueppelii||Phyllidiidae||d|||||gen|red:C:65 phil:R:2 mal:R:2|
+o457332|Phyllidia schupporum||Phyllidiidae||d|||||gen|red:C:7|
+o536614|Phyllidia tula||Phyllidiidae||d|||||gen|indo:E:1|
+o1458826|Phyllidia undula||Phyllidiidae||d|||||gen|red:C:31|
+phyllidia_v|Phyllidia varicosa|Phyllidie variqueuse|Phyllidiidae|7|d|#1a1a1a||#ffd400||lines|med:R:3 red:C:53 indo:C:825 phil:C:426 mal:C:153 thai:C:314|Crêtes bleu-gris à tubercules jaunes sur fond noir.
+o536634|Phyllidia willani||Phyllidiidae||d|||||gen|indo:U:20 phil:C:29 mal:U:4 thai:R:2|
+o1598010|Phyllidiella albonigra||Phyllidiidae||d|||||gen|indo:VR:1 phil:VR:1|
+o536687|Phyllidiella annulata||Phyllidiidae||d|||||gen|med:VR:1 indo:R:6 phil:U:8 mal:R:2 thai:U:5|
+o536706|Phyllidiella cooraburrama||Phyllidiidae||d|||||gen|med:R:2 red:VR:1 indo:U:15 phil:U:11 mal:R:2 thai:R:2|
+o536707|Phyllidiella granulata||Phyllidiidae||d|||||gen|indo:U:20 phil:U:9 mal:U:7 thai:R:2|
+o457331|Phyllidiella hageni||Phyllidiidae||d|||||gen|indo:R:4 thai:R:2|
+o536708|Phyllidiella lizae||Phyllidiidae||d|||||gen|red:VR:1 indo:C:28 phil:U:15 mal:R:3 thai:R:3|
+o815819|Phyllidiella meandrina||Phyllidiidae||d|||||gen|thai:E:1|
+o536691|Phyllidiella nigra||Phyllidiidae||d|||||gen|med:R:2 indo:C:61 phil:C:72 mal:C:19 thai:C:143|
+phyllidiella_p|Phyllidiella pustulosa|Phyllidie pustuleuse|Phyllidiidae|5|d|#111111||#ff9ec4||spots|med:R:4 red:C:32 indo:C:582 phil:C:247 mal:C:89 thai:C:88|Noire couverte de pustules roses.
+o536695|Phyllidiella rosans||Phyllidiidae||d|||||gen|thai:E:1|
+o536709|Phyllidiella rudmani||Phyllidiidae||d|||||gen|indo:C:85 phil:C:37 mal:C:14 thai:C:34|
+o221070|Phyllidiella zeylanica||Phyllidiidae||d|||||gen|indo:C:27 phil:VR:1 mal:VR:1 thai:C:75|
+o536725|Phyllidiopsis annae||Phyllidiidae||d|||||gen|indo:C:149 phil:C:114 mal:C:15 thai:U:5|
+o536728|Phyllidiopsis burni||Phyllidiidae||d|||||gen|indo:U:21 phil:U:7 mal:VR:1 thai:VR:1|
+o536710|Phyllidiopsis cardinalis||Phyllidiidae||d|||||gen|red:VR:1 indo:C:34 phil:U:18 mal:U:5 thai:U:5|
+o536712|Phyllidiopsis dautzenbergi||Phyllidiidae||d|||||gen|red:C:13|
+o536729|Phyllidiopsis fissurata||Phyllidiidae||d|||||gen|med:R:2 indo:U:15 phil:C:56 mal:U:6 thai:R:3|
+o536715|Phyllidiopsis gemmata||Phyllidiidae||d|||||gen|indo:R:3 thai:C:8|
+o536716|Phyllidiopsis krempfi||Phyllidiidae||d|||||gen|med:VR:1 indo:C:109 phil:C:106 mal:C:45 thai:C:16|
+o536720|Phyllidiopsis loricata||Phyllidiidae||d|||||gen|phil:R:2 thai:VR:1|
+o536724|Phyllidiopsis phiphiensis||Phyllidiidae||d|||||gen|mal:VR:1 thai:C:27|
+o536576|Phyllidiopsis quadrilineata||Phyllidiidae||d|||||gen|indo:E:1|
+o536717|Phyllidiopsis shireenae||Phyllidiidae||d|||||gen|med:VR:1 indo:C:160 phil:C:125 mal:C:31 thai:U:5|
+o536718|Phyllidiopsis sinaiensis||Phyllidiidae||d|||||gen|red:C:32|
+o536726|Phyllidiopsis sphingis||Phyllidiidae||d|||||gen|indo:U:8 phil:U:14 mal:R:2|
+o536722|Phyllidiopsis striata||Phyllidiidae||d|||||gen|indo:VR:1 phil:U:20 thai:C:19|
+o599830|Phyllidiopsis xishaensis||Phyllidiidae||d|||||gen|med:R:2 indo:C:96 phil:C:112 mal:C:37 thai:C:20|
+o581832|Phylliroe bucephala||Phylliroidae||a|||||gen|med:U:31 indo:VR:1 phil:R:2|
+o819175|Phyllodesmium acanthorhinum||Myrrhinidae||a|||||gen|thai:E:1|
+phyllo_bri|Phyllodesmium briareum|Phyllodesmium de Briareum|Myrrhinidae|6|a|#9a8a5a||#5a4a2a|#8a7a4a|none|indo:C:145 phil:C:342 mal:C:66 thai:C:10|Imite à la perfection le corail mou Briareum dont elle se nourrit.
+o548883|Phyllodesmium colemani||Myrrhinidae||a|||||gen|red:C:6 indo:C:26 phil:C:59 mal:R:3|
+o548878|Phyllodesmium crypticum||Myrrhinidae||a|||||gen|red:U:4 indo:C:65 phil:C:84 mal:U:8 thai:VR:1|
+o221074|Phyllodesmium hyalinum||Myrrhinidae||a|||||gen|red:C:13 indo:R:6 phil:U:7|
+phyllo_irio|Phyllodesmium iriomotense|Phyllodesmium d'Iriomote|Myrrhinidae|1.5|a|#d8c8a8||#7a5a3a|#c8b088|none|indo:C:93 phil:R:2|Minuscule et quasi invisible sur son corail mou.
+o388630|Phyllodesmium jakobsenae||Myrrhinidae||a|||||gen|indo:C:26 phil:C:91|
+o599304|Phyllodesmium kabiranum||Myrrhinidae||a|||||gen|indo:U:20 phil:C:35 mal:R:2|
+o457929|Phyllodesmium karenae||Myrrhinidae||a|||||gen|indo:U:9 phil:R:3|
+o456998|Phyllodesmium koehleri||Myrrhinidae||a|||||gen|indo:U:9 phil:C:92 mal:VR:1 thai:VR:1|
+o1043554|Phyllodesmium lembehense||Myrrhinidae||a|||||gen|indo:U:9 phil:U:7|
+o457000|Phyllodesmium lizardense||Myrrhinidae||a|||||gen|indo:U:25 phil:U:23|
+phyllo_long|Phyllodesmium longicirrum|Phyllodesmium géant|Myrrhinidae|12|a|#c8b88a||#6a8a3a|#b8c08a|none|indo:C:131 phil:U:21 mal:U:4|Grands cérates aplatis vert-beige, abrite des algues symbiotiques.
+o534071|Phyllodesmium macphersonae||Myrrhinidae||a|||||gen|indo:C:95 phil:U:21 mal:U:4 thai:R:2|
+o548880|Phyllodesmium magnum||Myrrhinidae||a|||||gen|red:R:2 indo:C:46 phil:U:22 mal:U:4 thai:C:17|
+o599305|Phyllodesmium opalescens||Myrrhinidae||a|||||gen|indo:U:24 phil:C:57 mal:VR:1 thai:VR:1|
+o388331|Phyllodesmium parangatum||Myrrhinidae||a|||||gen|indo:R:6 phil:C:35|
+o599306|Phyllodesmium pecten||Myrrhinidae||a|||||gen|indo:R:4 phil:VR:1|
+o457930|Phyllodesmium pinnatum||Myrrhinidae||a|||||gen|indo:R:5 phil:C:52|
+o534073|Phyllodesmium poindimiei||Myrrhinidae||a|||||gen|indo:C:56 phil:C:68 mal:U:9 thai:VR:1|
+o390071|Phyllodesmium rudmani||Myrrhinidae||a|||||gen|indo:C:30 phil:C:82|
+o225502|Phyllodesmium serratum||Myrrhinidae||a|||||gen|indo:R:4 phil:VR:1 mal:R:3|
+o457931|Phyllodesmium tuberculatum||Myrrhinidae||a|||||gen|indo:U:9 phil:C:57 mal:R:2|
+o819176|Phyllodesmium undulatum||Myrrhinidae||a|||||gen|indo:R:6 phil:R:6 mal:R:3 thai:VR:1|
+o536548|Pinufius rebus||Pinufiidae||a|||||gen|indo:R:2 phil:U:10 mal:VR:1|
+o140785|Piseinotecus sphaeriferus||Piseinotecidae||a|||||gen|med:E:1|
+platydoris|Platydoris argo|Doris argo|Discodorididae|8|d|#c2411f|#d9622f|#7a2412||none|med:C:114 atl:C:25|Doris très aplatie rouge brique, texture veloutée.
+o387799|Platydoris cinereobranchiata||Discodorididae||d|||||gen|indo:U:10 phil:U:20 mal:VR:1 thai:VR:1|
+o599522|Platydoris cruenta||Discodorididae||d|||||gen|red:VR:1 indo:U:11 phil:U:19 mal:R:2 thai:R:2|
+o599523|Platydoris dierythros||Discodorididae||d|||||gen|mal:R:2 thai:VR:1|
+o534411|Platydoris ellioti||Discodorididae||d|||||gen|indo:U:7 phil:VR:1 thai:R:2|
+o560056|Platydoris formosa||Discodorididae||d|||||gen|indo:U:11 phil:U:11|
+o534407|Platydoris inframaculata||Discodorididae||d|||||gen|indo:R:2 phil:R:3|
+o387800|Platydoris inornata||Discodorididae||d|||||gen|indo:R:4 phil:R:6|
+o387801|Platydoris ocellata||Discodorididae||d|||||gen|indo:R:5 phil:R:3|
+o599524|Platydoris pulchra||Discodorididae||d|||||gen|red:VR:1 indo:R:4|
+o387803|Platydoris sabulosa||Discodorididae||d|||||gen|indo:R:5 phil:R:6|
+o560057|Platydoris sanguinea||Discodorididae||d|||||gen|indo:C:73 phil:C:42 thai:VR:1|
+o221067|Platydoris scabra||Discodorididae||d|||||gen|red:VR:1 indo:VR:1 phil:U:7 mal:U:4 thai:U:4|
+o599525|Platydoris striata||Discodorididae||d|||||gen|red:E:1|
+o730443|Pleurolidia juliae||Pleurolidiidae||a|||||gen|indo:R:5 phil:VR:1 mal:VR:1|
+o404968|Plocamopherus ceylonicus||Polyceridae||d|||||gen|red:R:2 indo:C:45 phil:C:26 thai:R:2|
+o531273|Plocamopherus imperialis||Polyceridae||d|||||gen|indo:R:4|
+o531280|Plocamopherus indicus||Polyceridae||d|||||gen|red:E:1|
+o390179|Plocamopherus maculapodium||Polyceridae||d|||||gen|indo:U:16 phil:U:20 thai:VR:1|
+o390180|Plocamopherus margaretae||Polyceridae||d|||||gen|indo:U:7|
+o141712|Plocamopherus ocellatus||Polyceridae||d|||||gen|med:R:4 red:VR:1|
+o390178|Plocamopherus pecoso||Polyceridae||d|||||gen|indo:U:10 phil:U:20 thai:VR:1|
+o531069|Plocamopherus tilesii||Polyceridae||d|||||gen|indo:C:32 phil:U:10 mal:U:5 thai:C:8|
+o531355|Polycera abei||Polyceridae||d|||||gen|indo:U:9 phil:R:3 thai:VR:1|
+o140831|Polycera aurantiomarginata||Polyceridae||d|||||gen|med:R:2 atl:U:7|
+o140833|Polycera elegans||Polyceridae||d|||||gen|med:R:3 atl:VR:1|
+polycera_f|Polycera faeroensis|Polycère des Féroé|Polyceridae|4|d|#ffffff||#ffd400|#ffd400|spots|atl:C:27|Blanche, appendices frontaux et pointes jaunes.
+o531365|Polycera fujitai||Polyceridae||d|||||gen|indo:E:1|
+o140835|Polycera hedgpethi||Polyceridae||d|||||gen|med:C:161|
+o531368|Polycera japonica||Polyceridae||d|||||gen|indo:R:5 phil:R:4|
+o1541498|Polycera kernowensis||Polyceridae||d|||||gen|atl:C:66|
+o531372|Polycera melanosticta||Polyceridae||d|||||gen|red:VR:1 thai:VR:1|
+o1451585|Polycera norvegica||Polyceridae||d|||||gen|atl:C:40|
+polycera_q|Polycera quadrilineata|Polycère à quatre lignes|Polyceridae|3|d|#f5f5f5||#ffd400|#ffd400|lines|med:C:292 atl:C:102|Blanc translucide avec lignes jaunes, appendices frontaux jaunes.
+o531377|Polycera risbeci||Polyceridae||d|||||gen|red:R:2 indo:U:8 phil:U:9 mal:VR:1 thai:R:2|
+o140839|Polycerella emertoni||Polyceridae||d|||||gen|med:U:12|
+o140858|Proctonotus mucroniferus||Proctonotidae||a|||||gen|atl:R:6|
+o599250|Protaeolidiella atra||Pleurolidiidae||a|||||gen|indo:U:8 phil:VR:1|
+o139919|Pruvotfolia pselliotes||Facelinidae||a|||||gen|atl:C:60|
+o1545583|Pruvotfolia rhodopos||Facelinidae||a|||||gen|red:C:8 indo:R:6 phil:C:24 mal:R:2|
+o213527|Pteraeolidia ianthina||Facelinidae||a|||||gen|med:VR:1 red:C:12 indo:C:198 phil:C:83 mal:C:51 thai:C:20|
+pteraeolidia|Pteraeolidia semperi|Pteraeolidie bleue|Facelinidae|10|a|#3a2a5a||#3fd0ff|#6f4fb0|none|red:C:19 indo:C:855 phil:C:350 mal:C:245 thai:C:143|Longue éolide « dragon bleu » à cérates en grappes, couleur variable brun à violet.
+o536734|Reticulidia fungia||Phyllidiidae||d|||||gen|med:VR:1 indo:C:103 phil:C:68 mal:C:19|
+o536733|Reticulidia halgerda||Phyllidiidae||d|||||gen|indo:C:44 phil:C:142 mal:C:14|
+o387808|Reticulidia suzanneae||Phyllidiidae||d|||||gen|indo:VR:1 phil:VR:1 mal:VR:1 thai:C:18|
+robo_gracilis|Roboastra gracilis|Roboastra gracile|Polyceridae|4|d|#1a2a5a||#ffd400||lines|red:U:4 indo:C:56 phil:C:71 mal:C:50 thai:C:22|Bleu marine à lignes jaunes, prédatrice de Tambja.
+roboastra_l|Roboastra luteolineata|Roboastra à lignes jaunes|Polyceridae|5|d|#111a2a||#ffd400||lines|red:R|Bleu nuit striée de lignes jaunes.
+o816917|Roboastra tentaculata||Polyceridae||d|||||gen|indo:U:13 phil:R:2 mal:R:2 thai:R:2|
+o533989|Rostanga bifurcata||Discodorididae||d|||||gen|indo:U:12 phil:VR:1 mal:VR:1|
+o579073|Rostanga lutescens||Discodorididae||d|||||gen|indo:U:21 phil:U:10 mal:VR:1|
+o599529|Rostanga orientalis||Discodorididae||d|||||gen|indo:R:3|
+o141404|Rostanga rubra||Discodorididae||d|||||gen|med:R:4 atl:C:32 phil:VR:1|
+o890616|Rubramoena amoena||Trinchesiidae||a|||||gen|atl:R:3|
+o599307|Sakuraeolis gujaratica||Facelinidae||a|||||gen|phil:E:1|
+o599308|Sakuraeolis kirembosa||Facelinidae||a|||||gen|indo:U:14 phil:R:2|
+o1635077|Sakuraeolis marhe||Facelinidae||a|||||gen|indo:R:6 phil:R:4|
+o599309|Sakuraeolis nungunoides||Facelinidae||a|||||gen|indo:C:32 phil:U:15 mal:U:9 thai:U:7|
+o766653|Samla bicolor||Samlidae||a|||||gen|red:C:11 indo:C:350 phil:C:144 mal:C:31 thai:C:30|
+o1047248|Samla bilas||Samlidae||a|||||gen|red:U:4 indo:C:94 phil:C:97 mal:U:8|
+o1047249|Samla macassarana||Samlidae||a|||||gen|indo:R:3 phil:R:6 mal:VR:1|
+o1047250|Samla riwo||Samlidae||a|||||gen|indo:C:133 phil:C:72 mal:C:14 thai:U:7|
+o209605|Sclerodoris apiculata||Discodorididae||d|||||gen|indo:U:10 phil:R:2|
+o209603|Sclerodoris coriacea||Discodorididae||d|||||gen|indo:VR:1 phil:R:6|
+o1646345|Sclerodoris faninozi||Discodorididae||d|||||gen|indo:R:3 phil:R:2|
+o872299|Sclerodoris rubicunda||Discodorididae||d|||||gen|indo:R:2 phil:R:4|
+o209606|Sclerodoris tuberculata||Discodorididae||d|||||gen|red:VR:1 indo:C:90 phil:C:36|
+o606494|Scyllaea fulva||Scyllaeidae||a|||||gen|indo:R:5 phil:U:7 mal:R:2 thai:VR:1|
+o141425|Scyllaea pelagica||Scyllaeidae||a|||||gen|med:R:2 indo:R:5 phil:R:2|
+o548868|Sebadoris fragilis||Discodorididae||d|||||gen|med:VR:1 red:VR:1 indo:U:8 phil:U:15 mal:R:3 thai:U:7|
+o221068|Sebadoris nubilosa||Discodorididae||d|||||gen|red:R:2 indo:R:2 phil:R:2 mal:VR:1 thai:VR:1|
+spurilla|Spurilla neapolitana|Spurille napolitaine|Aeolidiidae|5|a|#e8b28a||#ffffff|#d98a5a|none|med:C:95 atl:C:72 red:R|Cérates recourbés orangés ponctués de blanc.
+o872614|Subcuthona pallida||Fionidae||a|||||gen|indo:R:2 phil:R:3|
+o531178|Tambja affinis||Polyceridae||d|||||gen|red:C:26 indo:U:9 phil:VR:1 thai:C:15|
+tambja_c|Tambja ceutae|Tambja de Ceuta|Polyceridae|4|d|#0e5e3a||#2a8cff|#2a8cff|lines|med:R:2 atl:VR:1 red:VR:1|Vert sombre rayé de bleu électrique.
+o531190|Tambja eliora||Polyceridae||d|||||gen|indo:VR:1 mal:VR:1|
+o389378|Tambja gabrielae||Polyceridae||d|||||gen|indo:C:153 phil:U:11 mal:VR:1 thai:VR:1|
+o816920|Tambja kava||Polyceridae||d|||||gen|indo:R:5 phil:R:3|
+tambja_mor|Tambja morosa|Tambja sombre|Polyceridae|6|d|#0a1a3a|#3fd0ff|#3fd0ff||none|indo:C:356 phil:C:198 mal:C:12 thai:U:6|Bleu nuit à bord bleu électrique.
+o531196|Tambja olivaria||Polyceridae||d|||||gen|indo:R:5 phil:C:35 thai:R:2|
+o1036106|Tambja pulcherrima||Polyceridae||d|||||gen|indo:E:1|
+o531186|Tambja sagamiana||Polyceridae||d|||||gen|indo:E:1|
+o389380|Tambja victoriae||Polyceridae||d|||||gen|indo:E:1|
+o140797|Taringa armata||Discodorididae||d|||||gen|med:R:4|
+o140800|Taringa faba||Discodorididae||d|||||gen|med:E:1|
+o457500|Taringa halgerda||Discodorididae||d|||||gen|med:VR:1 indo:C:56 phil:C:57 mal:U:6 thai:R:2|
+o1791536|Tayuva coerulescens||Discodorididae||d|||||gen|indo:R:6 phil:R:4 mal:VR:1 thai:VR:1|
+o1791535|Tayuva confusa||Discodorididae||d|||||gen|atl:R:2|
+o578710|Tayuva lilacina||Discodorididae||d|||||gen|med:U:13 atl:R:3 indo:U:16 phil:C:30 mal:VR:1 thai:U:6|
+o1765161|Tenellia acinosa||Trinchesiidae||a|||||gen|indo:U:9 thai:VR:1|
+o141639|Tenellia adspersa||Trinchesiidae||a|||||gen|atl:E:1|
+o1793308|Tenellia albopunctata||Trinchesiidae||a|||||gen|med:E:1|
+o1793310|Tenellia anulata||Trinchesiidae||a|||||gen|indo:R:4|
+o1783801|Tenellia bughaw||Trinchesiidae||a|||||gen|indo:C:33 phil:C:33 mal:U:8 thai:VR:1|
+o986812|Tenellia caerulea||Trinchesiidae||a|||||gen|med:C:140 atl:R:6 indo:VR:1|
+o1793296|Tenellia cuanensis||Trinchesiidae||a|||||gen|med:U:21 atl:VR:1|
+o1793339|Tenellia diversicolor||Trinchesiidae||a|||||gen|indo:U:12 phil:VR:1|
+o890623|Tenellia foliata||Trinchesiidae||a|||||gen|med:VR:1 atl:U:8|
+o1783807|Tenellia fuscostriata||Trinchesiidae||a|||||gen|phil:R:2 thai:U:6|
+o1347375|Tenellia genovae||Trinchesiidae||a|||||gen|med:C:34 atl:R:3|
+o1783820|Tenellia goniophaga||Trinchesiidae||a|||||gen|red:U:4 indo:C:26 phil:R:4 mal:VR:1 thai:VR:1|
+o890625|Tenellia gymnota||Trinchesiidae||a|||||gen|atl:R:4|
+o1793352|Tenellia ilonae||Trinchesiidae||a|||||gen|med:R:5|
+o890628|Tenellia lugubris||Trinchesiidae||a|||||gen|red:VR:1 indo:U:23 phil:C:29 mal:C:10 thai:U:5|
+o890629|Tenellia maua||Trinchesiidae||a|||||gen|med:R:3|
+o890630|Tenellia melanobrachia||Trinchesiidae||a|||||gen|red:C:7 indo:C:38 phil:C:86 mal:U:6 thai:C:16|
+o1793360|Tenellia miniostriata||Trinchesiidae||a|||||gen|med:U:16|
+o890631|Tenellia minor||Trinchesiidae||a|||||gen|indo:R:5 phil:C:24|
+o1793307|Tenellia morrowae||Trinchesiidae||a|||||gen|med:C:255 atl:R:5|
+o1783802|Tenellia nakapila||Trinchesiidae||a|||||gen|red:R:2 indo:C:32 phil:C:48|
+o1793362|Tenellia ocellata||Trinchesiidae||a|||||gen|med:C:83 atl:C:22|
+o890632|Tenellia ornata||Trinchesiidae||a|||||gen|med:VR:1 indo:U:9 phil:R:4 thai:VR:1|
+o1783850|Tenellia osezakiensis||Trinchesiidae||a|||||gen|thai:E:1|
+o890633|Tenellia poritophages||Trinchesiidae||a|||||gen|indo:VR:1 phil:R:6 mal:VR:1|
+o1783800|Tenellia puti||Trinchesiidae||a|||||gen|indo:C:81 phil:C:25|
+o890635|Tenellia sibogae||Trinchesiidae||a|||||gen|med:VR:1 red:C:15 indo:C:89 phil:C:80 mal:C:17 thai:C:36|
+o986814|Tenellia speciosa||Trinchesiidae||a|||||gen|indo:E:1|
+o1783808|Tenellia viei||Trinchesiidae||a|||||gen|indo:R:5 phil:U:10 mal:VR:1 thai:U:6|
+o890636|Tenellia viridis||Trinchesiidae||a|||||gen|atl:R:3|
+o1783799|Tenellia yamasui||Trinchesiidae||a|||||gen|indo:C:68 phil:C:36 mal:C:13 thai:U:7|
+o141641|Tergipes tergipes||Tergipedidae||a|||||gen|med:U:32 atl:C:22|
+o890612|Tergiposacca longicerata||Fionidae||a|||||gen|indo:U:19 phil:U:18|
+o1635086|Tergiposacca perspicua||Fionidae||a|||||gen|indo:E:1|
+tethys|Tethys fimbria|Téthys frangée|Tethydidae|20|d|#f1ebe2||#5a4a3a||spots|med:C:388 atl:U:10|Très grande, voile buccal en éventail, sort surtout la nuit.
+o1883888|Thecacera melkyi||Polyceridae||d|||||gen|indo:U:20|
+thecacera|Thecacera pacifica|Nudibranche Pikachu|Polyceridae|2|d|#ffd400|#3a6cff|#111111||spots|red:U:4 indo:C:73 phil:U:18 mal:VR thai:VR|Jaune vif à pointes noires et bleues, rhinophores en oreilles.
+o140840|Thecacera pennigera||Polyceridae||d|||||gen|med:VR:1 atl:C:21 indo:VR:1 thai:R:2|
+o527538|Thecacera picta||Polyceridae||d|||||gen|indo:C:122 phil:C:305 mal:C:34 thai:U:4|
+o1883897|Thecacera pikachu||Polyceridae||d|||||gen|indo:U:17 phil:R:2 mal:VR:1|
+o139590|Thordisa azmanii||Discodorididae||d|||||gen|atl:R:4|
+o139591|Thordisa filix||Discodorididae||d|||||gen|med:R:3|
+o457030|Thordisa oliva||Discodorididae||d|||||gen|indo:R:2 phil:VR:1|
+o533995|Thordisa sanguinea||Discodorididae||d|||||gen|indo:E:1|
+o533996|Thordisa verrucosa||Discodorididae||d|||||gen|indo:E:1|
+o599532|Thordisa villosa||Discodorididae||d|||||gen|indo:R:4 phil:R:3 mal:U:4 thai:VR:1|
+o558679|Thorunna africana||Chromodorididae||d|||||gen|red:C:12 indo:R:6|
+o559976|Thorunna australis||Chromodorididae||d|||||gen|indo:C:44 phil:U:18 thai:U:5|
+o558680|Thorunna daniellae||Chromodorididae||d|||||gen|indo:C:71 phil:C:53 mal:R:2 thai:VR:1|
+o558678|Thorunna florens||Chromodorididae||d|||||gen|indo:C:109 phil:U:23 thai:VR:1|
+o558609|Thorunna furtiva||Chromodorididae||d|||||gen|indo:C:104 phil:C:156 mal:C:31 thai:R:2|
+o457655|Thorunna halourga||Chromodorididae||d|||||gen|indo:C:129 phil:C:30 mal:R:2|
+o558683|Thorunna horologia||Chromodorididae||d|||||gen|indo:VR:1 thai:U:7|
+o457656|Thorunna kahuna||Chromodorididae||d|||||gen|indo:R:2|
+o559977|Thorunna punicea||Chromodorididae||d|||||gen|indo:VR:1 phil:R:4|
+o559979|Thorunna purpuropedis||Chromodorididae||d|||||gen|indo:U:7 phil:R:3 thai:R:3|
+o606230|Thorunna speciosa||Chromodorididae||d|||||gen|indo:R:5|
+o457504|Trapania armilla||Goniodorididae||d|||||gen|indo:U:17 thai:VR:1|
+o597187|Trapania aurata||Goniodorididae||d|||||gen|indo:U:12 phil:U:9|
+o533850|Trapania brunnea||Goniodorididae||d|||||gen|indo:VR:1 phil:R:2|
+o457505|Trapania caerulea||Goniodorididae||d|||||gen|indo:U:14|
+o597188|Trapania darvelli||Goniodorididae||d|||||gen|indo:R:4 phil:R:6 mal:U:7 thai:U:6|
+o457509|Trapania euryeia||Goniodorididae||d|||||gen|red:VR:1 indo:U:25 phil:U:15 thai:U:4|
+o457510|Trapania gibbera||Goniodorididae||d|||||gen|indo:C:39 phil:U:17 mal:U:4 thai:U:4|
+o597191|Trapania japonica||Goniodorididae||d|||||gen|phil:R:3 mal:VR:1 thai:R:2|
+o1580693|Trapania kahel||Goniodorididae||d|||||gen|indo:R:3 phil:R:6 mal:R:3|
+o1580694|Trapania kamagong||Goniodorididae||d|||||gen|indo:C:27 phil:R:6|
+o1580696|Trapania lemnalioides||Goniodorididae||d|||||gen|phil:U:20 mal:R:2|
+o140043|Trapania lineata||Goniodorididae||d|||||gen|med:C:73 atl:C:38|
+trapania|Trapania maculata|Trapania tachetée|Goniodorididae|2|d|#ffffff||#f2a20a|#f2a20a|spots|med:C:38 atl:U:15|Petite, blanche à taches jaune-orangé, appendices jaunes.
+o457512|Trapania miltabrancha||Goniodorididae||d|||||gen|indo:C:47 phil:U:21 thai:VR:1|
+o457513|Trapania naeva||Goniodorididae||d|||||gen|indo:R:4 phil:R:2 thai:VR:1|
+o457515|Trapania palmula||Goniodorididae||d|||||gen|red:VR:1 indo:C:98 phil:C:35 mal:U:6|
+o597189|Trapania reticulata||Goniodorididae||d|||||gen|indo:U:15|
+o388695|Trapania safracornia||Goniodorididae||d|||||gen|indo:E:1|
+o457516|Trapania scurra||Goniodorididae||d|||||gen|indo:C:71 phil:C:24|
+o457517|Trapania squama||Goniodorididae||d|||||gen|indo:VR:1 phil:R:2|
+o1580697|Trapania stegodon||Goniodorididae||d|||||gen|indo:R:5 phil:R:2|
+o1580698|Trapania tamaraw||Goniodorididae||d|||||gen|indo:C:37 phil:R:4 mal:R:2 thai:VR:1|
+o140047|Trapania tartanella||Goniodorididae||d|||||gen|med:U:17 atl:U:16|
+o1580699|Trapania tatsulok||Goniodorididae||d|||||gen|indo:VR:1 phil:VR:1|
+o1580700|Trapania tigger||Goniodorididae||d|||||gen|indo:R:5 phil:R:2|
+o597190|Trapania toddi||Goniodorididae||d|||||gen|indo:C:33 phil:R:2 mal:R:3 thai:U:5|
+o457518|Trapania tora||Goniodorididae||d|||||gen|indo:U:23 mal:C:10|
+o1580701|Trapania undulata||Goniodorididae||d|||||gen|indo:R:2 phil:VR:1|
+o457519|Trapania vitta||Goniodorididae||d|||||gen|red:R:2 indo:C:53 phil:C:57 mal:U:5 thai:U:4|
+o416648|Tritonia hombergii||Tritoniidae||d|||||gen|atl:C:89|
+tritonia|Tritonia striata|Tritonia striée|Tritoniidae|2|d|#f4f4f4||#d8d8d8|#ffffff|lines|med:R|Blanche avec fines lignes, panaches branchiaux le long des flancs.
+tritoniopsis|Tritoniopsis elegans|Tritoniopsis élégante|Tritoniidae|8|d|#e8d0c0||#ffffff|#ffffff|lines|red:R:2 indo:U:9 phil:U:11 mal:U:6 thai:R:3|Panaches blancs le long du dos, sur les coraux mous.
+o1036127|Tyrannodoris europaea||Polyceridae||d|||||gen|med:U:7 atl:R:6|
+o1036120|Tyrannodoris luteolineata||Polyceridae||d|||||gen|indo:C:57 phil:C:24 mal:C:20 thai:U:5|
+o1036129|Tyrannodoris nikolasi||Polyceridae||d|||||gen|mal:E:1|
+o1036134|Tyrannodoris tigris||Polyceridae||d|||||gen|indo:E:1|
+o1328076|Unidentia aliciae||Unidentiidae||a|||||gen|indo:R:5 phil:U:7 thai:C:27|
+o713878|Unidentia angelvaldesi||Unidentiidae||a|||||gen|indo:R:4 phil:R:2|
+o1049574|Unidentia sandramillenae||Unidentiidae||a|||||gen|indo:C:308 phil:U:8 mal:VR:1 thai:R:2|
+o866649|Verconia alboannulata||Chromodorididae||d|||||gen|red:VR:1 indo:R:4 phil:C:54 mal:R:2 thai:U:4|
+o866653|Verconia decussata||Chromodorididae||d|||||gen|indo:R:4|
+o866655|Verconia hongkongiensis||Chromodorididae||d|||||gen|mal:R:2 thai:VR:1|
+o866656|Verconia laboutei||Chromodorididae||d|||||gen|indo:U:14 phil:U:15 thai:VR:1|
+o866657|Verconia nivalis||Chromodorididae||d|||||gen|indo:E:1|
+o866658|Verconia norba||Chromodorididae||d|||||gen|red:R:2 indo:U:7 phil:C:24 mal:VR:1 thai:R:3|
+o866661|Verconia purpurea||Chromodorididae||d|||||gen|indo:E:1|
+o866662|Verconia romeri||Chromodorididae||d|||||gen|indo:U:12 phil:U:23 mal:VR:1|
+o866663|Verconia simplex||Chromodorididae||d|||||gen|med:VR:1 indo:U:17 phil:U:23 mal:U:4 thai:C:10|
+o866665|Verconia subnivalis||Chromodorididae||d|||||gen|indo:R:5|
+o866666|Verconia sudanica||Chromodorididae||d|||||gen|red:R:2|
+o866667|Verconia varians||Chromodorididae||d|||||gen|indo:R:5 phil:R:4|
+o866668|Verconia verconiforma||Chromodorididae||d|||||gen|indo:VR:1 phil:R:3|
